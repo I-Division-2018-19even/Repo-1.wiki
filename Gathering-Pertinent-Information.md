@@ -1,5 +1,5 @@
 # Gathering Pertinent Information
 
-A|B
+A|B|5
 -|-
-C|D
+C|D|6
