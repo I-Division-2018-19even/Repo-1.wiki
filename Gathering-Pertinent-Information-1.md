@@ -11,8 +11,6 @@ _There is a need for an innovative useless machine as an entertainment source in
  
 An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
 Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
-
-![n](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKDEw_lODgdLEih1XDzJnn53edkqe5-bNsocD_GPhLIihGYDeU)
                 
                                            Fig 1
 ADVANTAGES : 
@@ -49,7 +47,6 @@ SOURCES OF INFORMATION
 
 A word and shape of 'bubble' were used as a graphic convention describing a imaginary form of speech and thought of characters in comic books. Inspired from those metaphors of bubble, I introduce an interactive art/ toy project representing the ephemeral and intangible properties of human's communication.
 
-![x](https://cdn.instructables.com/FGF/ZY1K/JQGYGPWE/FGFZY1KJQGYGPWE.LARGE.jpg?auto=webp&width=500&crop=3:2)
 
 Once speech is shouted out from a speaker, the sound of speech never lasts and it lost its meaning unless there is a listener. Even if the speech is heard by someone, the message will be forgotten as time goes. The shapeless, intangible, and invisible speech is transformed into a semi-tangible yet still insubstantial form of visible bubble. To present this art concept, I created a bubble machine that provides person-to-person and person-to-space interaction.
 
@@ -89,8 +86,6 @@ A proportional-integral-derivative (PID) regulator is used to compensate the mov
 
 Servos like this usually operate in radio control vehicles and they are very easy to drive. A pot coupled to the shaft generates a pulse that the servo internally compares to a pulse from the microcontroller. If the pulse is wider than the reference pulse, the motor drives in one direction. If the pulse is narrower than the reference, the motor operates in the other direction. Just how much it drives depends on how much difference there is between the two pulses. When the pulses match, the servo motor stops moving. This pulse arrangement is very simple to drive from a logic output on an Arduino or other microcontrollers.
 
-![n](https://i.ytimg.com/vi/FBy_e4yvqhQ/hqdefault.jpg)
-
 The build details are a bit sparse, but you can see in the video the general layout, and she links to a similar project that inspired this one if you are looking for more details.
 
 You can do the same trick in two dimensions if you prefer. Or perhaps you’d like to try using a time of flight sensor, instead are used by the PID regulator in the python program.
@@ -122,8 +117,6 @@ COMPONENTS USED :
 
 Vibrate the metal plate by using a tone generator.  As the pitch of the tone increases, geometric patterns will form and become more complex.
 
-![b](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTY0-metdvtt-wKNeJ01XgsieO0Rk6U5bE-Kd4ZdPT4DoPksUcqA)
-
 Any vibrating physical system is characterized by so-called normal modes, which are the distinct ways it can vibrate (move sinusoidally in simple harmonic motion) at some fundamental frequency, along with harmonics of these modes representing entire families of vibrational patterns at mathematical multiples of each fundamental frequency. Because waves superpose, complex patterns may be built from these simple components.
 
 # 5) PAPER HUNGRY ROBOT:
@@ -134,9 +127,8 @@ In this circuit, all parts are connected with Female - Female Dupont Cable. In o
 A servo motor uses 3 pins. Vcc and GND is essential. A PWM pin must be allocated with the servo motor. In this project, pin 13 is used.
 The sensor is an infrared sensor. The sensor uses 3 wires as well. In order to read distance from an object, the arduino neeeds to read an analog input. In this project, A7 pin is allocated.
 
-![Hungry Robot](https://i0.wp.com/www.open-electronics.org/wp-content/uploads/2018/08/hungry1.jpg?w=400&ssl=1)
-
-Electrical Components used
+Components Used
+Electrical Components
 * Aurdino nano.
 * PiMill MG90S Metal Gear Micro Servo
 * Adafruit infrared distance sensor
@@ -161,6 +153,9 @@ SOURCES OF INFORMATION :
 
 * https://www.instructables.com/id/HUNGRY-ROBOT-Eating-Robot-3D-PRINTER-ARDUINO-SENSO/
 * https://i0.wp.com/www.open-electronics.org/wp-content/uploads/2018/08/hungry1.jpg?w=628&ssl=1
+
+
+
 
 
 
