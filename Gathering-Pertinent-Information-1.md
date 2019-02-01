@@ -9,7 +9,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 EXISTING SOLUTIONS:
 
-1.# INFINITY MIRROR : 
+1. # INFINITY MIRROR : 
 An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
 Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
                 
