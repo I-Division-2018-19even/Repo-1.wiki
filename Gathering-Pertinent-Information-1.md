@@ -108,16 +108,10 @@ COMPONENTS USED :
 ELECTRICAL  COMPONENTS | MECHANICAL COMPONENTS
                       -|-
 1.	Aurdino Mega | 1. Wooden  board 
-                    -|-
 2.	Stepper Motor|   2. Aluminum Tube
-                                      -|-
-3.	PCB	                       |   3. Acrylic support parts
-                                      -|-
-4.	Capacitors and resistors       |  4. Nuts and bolts
-                                      -|-
-
-
-
+3.	PCB |  3. Acrylic support parts                                
+4.	Capacitors and resistors | 4. Nuts and bolts
+                 
 4. CYMATICS :
 
 'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
