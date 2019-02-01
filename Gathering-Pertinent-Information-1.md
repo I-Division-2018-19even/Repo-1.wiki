@@ -122,7 +122,7 @@ Vibrate the metal plate by using a tone generator.  As the pitch of the tone inc
 
 Any vibrating physical system is characterized by so-called normal modes, which are the distinct ways it can vibrate (move sinusoidally in simple harmonic motion) at some fundamental frequency, along with harmonics of these modes representing entire families of vibrational patterns at mathematical multiples of each fundamental frequency. Because waves superpose, complex patterns may be built from these simple components.
 
-# 2) PAPER HUNGRY ROBOT
+# 5) PAPER HUNGRY ROBOT
  
 It is a funny useless robot which engulfs whatever you load in its hand. It is aurdino based small robot which works on the battery.
 Mechanism Circuit data 
