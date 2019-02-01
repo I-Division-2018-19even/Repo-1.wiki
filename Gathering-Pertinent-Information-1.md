@@ -7,7 +7,7 @@ _There is a need for an innovative useless machine as an entertainment source in
 
 ###  EXISTING SOLUTIONS -
 
-**1) INFINITY MIRROR** :
+# 1)INFINITY MIRROR :
  
 An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
 Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
@@ -43,7 +43,7 @@ SOURCES OF INFORMATION
 * https://www.instructables.com/id/Octagonal-Infinity-Mirror-Table/
 * https://www.google.com/search?q=infinity+desk+top+mirror&tbm=isch&tbs=simg:CAQSlwEJma6CvLFjm18aiwELEKjU2AQaBAgVCAkMCxCwjKcIGmIKYAgDEij5F4QX4gzDAZgMwgH8F80MugOuF8c1yjXNNcU11zXuPcg1yTXTNcM1GjD7AhiqzBZDOp0hKEhIlcwGdX2n6buvbm3IMHlLQlcp4EokMw5VHpau5v599_1J5SmsgBAwLEI6u_1ggaCgoICAESBGXXs5MM&sa=X&ved=0ahUKEwj0wcHZmJjgAhUM6Y8KHSnYBhIQwg4IKygA  (Fig 1)
 
-**2) BUBBLE TALK MACHINE** : 
+# 2) BUBBLE TALK MACHINE : 
 
 A word and shape of 'bubble' were used as a graphic convention describing a imaginary form of speech and thought of characters in comic books. Inspired from those metaphors of bubble, I introduce an interactive art/ toy project representing the ephemeral and intangible properties of human's communication.
 
@@ -63,8 +63,6 @@ Here is the link for the materials used to build a iris bubble machine.
 [MATERIALS LIST] : 
 (https://goo.gl/XJqqoi)
 
-Now it's all assembled and ready to be run!
-
 The input for the machine is your speech and the output is opening of iris creating a soap membrane and running of fan to blow it out.
 
 Make sure all the power is correctly connected, check the polarity before run the machine.
@@ -79,7 +77,7 @@ The material list I shared also includes the parts needed for making the machine
 SOURCES OF INFORMATION :
 [BUBBLE TALK](https://www.instructables.com/id/Bubble-Talk-Turn-Your-Speech-Into-Bubbles/)
 
-**3) BALL BALANCING BOT** : 
+# 3) BALL BALANCING BOT : 
 
 This system holds a ball in balance on a plate. A webcam films the system and a python program analyzes the images to find the position of the ball. The python program calculates the tilting of the tray to prevent the ball from falling.
 
@@ -113,7 +111,7 @@ COMPONENTS USED :
 |PCB                      |   Acrylic support parts |                              
 |Capacitors and resistors |   Nuts and bolts        |
                  
-# **4) CYMATICS** :
+# 4) CYMATICS:
 
 'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
 
@@ -121,7 +119,7 @@ Vibrate the metal plate by using a tone generator.  As the pitch of the tone inc
 
 Any vibrating physical system is characterized by so-called normal modes, which are the distinct ways it can vibrate (move sinusoidally in simple harmonic motion) at some fundamental frequency, along with harmonics of these modes representing entire families of vibrational patterns at mathematical multiples of each fundamental frequency. Because waves superpose, complex patterns may be built from these simple components.
 
-**5) PAPER HUNGRY ROBOT**:
+# 5) PAPER HUNGRY ROBOT:
  
 It is a funny useless robot which engulfs whatever you load in its hand. It is aurdino based small robot which works on the battery.
 Mechanism Circuit data 
