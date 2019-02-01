@@ -105,12 +105,12 @@ DISADVANTAGES
 
 COMPONENTS USED :
 
-|ELECTRICAL  COMPONENTS	               |     MECHANICAL COMPONENTS|
+ELECTRICAL  COMPONENTS	               |     MECHANICAL COMPONENTS
               -                                   -
-|1.	Aurdino Mega	               |    1. Wooden  board |
-|2.	Stepper Motor	               |   2. Aluminum Tube|
-|3.	PCB	                       |   3. Acrylic support parts|
-|4.	Capacitors and resistors       |  4. Nuts and bolts|
+1.	Aurdino Mega	               |    1. Wooden  board 
+2.	Stepper Motor	               |   2. Aluminum Tube
+3.	PCB	                       |   3. Acrylic support parts
+4.	Capacitors and resistors       |  4. Nuts and bolts
 
 
 
