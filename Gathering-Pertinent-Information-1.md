@@ -12,21 +12,21 @@ An infinity mirror is a magical illusion mirror that gives a perception of great
 Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
                 
                                            Fig 1
-ADVANTAGES: 
+ADVANTAGES : 
 
 * Easy to operate.
 * Works on battery.
 * Mobile and compatible
 * Proves to have cheap maintenance cost.
 
-DISADVANTAGES
+DISADVANTAGES : 
 
 * Beholds not much human interaction.
 * Not stress relieving for all employees.
 * Subtle material used need to handle it cautiously.
 * No sensors installed to support human participation.
 
-MATERIALS USED
+MATERIALS USED : 
 
 |Electronics components | Mechanical components|
 |-----------------------|----------------------|
@@ -53,7 +53,7 @@ The machine has a iris mechanism that varies its outlet size reacting to your sp
 
 The floating bubble represents the subtle state of a message from interpersonal communications that lies in the middle of real and digital world. Also, it creates a few seconds of delay until it explodes, through which we like to say that it is never possible to have a real-time synchronized communication between two people even in a same space due to the limit of human perceptions.
 
-Iris Mechanism:
+Iris Mechanism :
 
 Inspired by the amazing great work The CNC Bubble Iris by Gordon Kirkwood, this project introduces the way to build a bubble iris machine in smaller and mobile size using 3D printer and Laser cutter, and shows you to make it interactive to your speech.
 
@@ -75,7 +75,7 @@ Sometimes, the machine makes very funny motions like a teddy bear snoring with b
 The material list I shared also includes the parts needed for making the machine mobile with Lipo battery, so try with that and playing with it walking around outside.
 
 
-SOURCES OF INFORMATION:
+SOURCES OF INFORMATION :
 [BUBBLE TALK](https://www.instructables.com/id/Bubble-Talk-Turn-Your-Speech-Into-Bubbles/)
 
 # 3) BALL BALANCING BOT : 
@@ -91,13 +91,13 @@ The build details are a bit sparse, but you can see in the video the general lay
 
 You can do the same trick in two dimensions if you prefer. Or perhaps you’d like to try using a time of flight sensor, instead are used by the PID regulator in the python program.
 
-ADVANTAGES
+ADVANTAGES : 
 * Involves gaming and lot of human interaction.
 * Sensors are used to a maximum extent.
 * PID Involved mechanism.
 * Level of accuracy is high.
 
-DISADVANTAGES
+DISADVANTAGES : 
 * Very sensitive to the external load.
 * Not compatible.
 * Very expensive.
@@ -150,7 +150,7 @@ DISADVANTAGES:
 * Needs to be charged after short duration.
 * Needs lots of maintenance.
 
-SOURCES OF INFORMATION
+SOURCES OF INFORMATION : 
 
 * https://www.instructables.com/id/HUNGRY-ROBOT-Eating-Robot-3D-PRINTER-ARDUINO-SENSO/
 * https://i0.wp.com/www.open-electronics.org/wp-content/uploads/2018/08/hungry1.jpg?w=628&ssl=1
