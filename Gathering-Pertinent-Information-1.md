@@ -1,0 +1,130 @@
+INTRODUCTION:
+The very first basic step towards every successful course project involves thorough literature survey.So below are some of the existing solutions and basic prerequisites to our need statement which is as mentioned below:
+
+NEED STATEMENT:
+
+ USELESS MACHINE:
+
+There is a need for an innovative useless machine as an entertainment source in a company work place. Company management expects the machine to aid for stress relieving of their employees. 
+
+EXISTING SOLUTIONS:
+
+1.INFINITY MIRROR : 
+An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
+Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
+                
+                                              Fig 1
+ADVANTAGES: 
+•	Easy to operate.
+•	Works on battery.
+•	Mobile and compatible
+•	Proves to have cheap maintenance cost.
+DISADVANTAGES
+•	Beholds not much human interaction.
+•	Not stress relieving for all employees.
+•	Subtle material used need to handle it cautiously.
+•	No sensors installed to support human participation.
+MATERIALS USED
+Electronics components:
+•	RGB LED strip.
+•	Power supplies.
+•	Adapter.
+•	Wirings
+
+Mechanical components:
+•	Oak(Supporting Material)
+•	Measuring Tape.
+•	Double sided foam backed adhesive.
+•	Cut mirror glass.
+•	Power drill.
+•	Screws.
+
+SOURCES OF INFORMATION
+•	https://www.wikihow.com/Make-an-Infinity-Mirror
+•	https://www.instructables.com/id/Octagonal-Infinity-Mirror-Table/
+•	https://www.google.com/search?q=infinity+desk+top+mirror&tbm=isch&tbs=simg:CAQSlwEJma6CvLFjm18aiwELEKjU2AQaBAgVCAkMCxCwjKcIGmIKYAgDEij5F4QX4gzDAZgMwgH8F80MugOuF8c1yjXNNcU11zXuPcg1yTXTNcM1GjD7AhiqzBZDOp0hKEhIlcwGdX2n6buvbm3IMHlLQlcp4EokMw5VHpau5v599_1J5SmsgBAwLEI6u_1ggaCgoICAESBGXXs5MM&sa=X&ved=0ahUKEwj0wcHZmJjgAhUM6Y8KHSnYBhIQwg4IKygA  (Fig 1)
+
+2.BUBBLE TALK MACHINE : 
+
+A word and shape of 'bubble' were used as a graphic convention describing a imaginary form of speech and thought of characters in comic books. Inspired from those metaphors of bubble, I introduce an interactive art/ toy project representing the ephemeral and intangible properties of human's communication.
+
+
+Once speech is shouted out from a speaker, the sound of speech never lasts and it lost its meaning unless there is a listener. Even if the speech is heard by someone, the message will be forgotten as time goes. The shapeless, intangible, and invisible speech is transformed into a semi-tangible yet still insubstantial form of visible bubble. To present this art concept, I created a bubble machine that provides person-to-person and person-to-space interaction.
+
+The machine has a iris mechanism that varies its outlet size reacting to your speech pattern as if it tries to speak something. Once the participant pauses, a fan inside of the machine generates airflow toward a bubble membrane created on the iris outlet and transforms it to various sizes of bubble.
+
+The floating bubble represents the subtle state of a message from interpersonal communications that lies in the middle of real and digital world. Also, it creates a few seconds of delay until it explodes, through which we like to say that it is never possible to have a real-time synchronized communication between two people even in a same space due to the limit of human perceptions.
+
+Iris Mechanism:
+
+Inspired by the amazing great work The CNC Bubble Iris by Gordon Kirkwood, this project introduces the way to build a bubble iris machine in smaller and mobile size using 3D printer and Laser cutter, and shows you to make it interactive to your speech.
+
+Here is the link for the materials used to build a iris bubble machine.
+
+[MATERIALS LIST] : 
+(https://goo.gl/XJqqoi)
+
+Now it's all assembled and ready to be run!
+
+The input for the machine is your speech and the output is opening of iris creating a soap membrane and running of fan to blow it out.
+
+Make sure all the power is correctly connected, check the polarity before run the machine.
+
+Depending on the fan's speed and the iris size (soap membrane surface area), the size of bubble and its emission motion are varied. I'd recommend to run several times to tune the parameter of fan speed and run timing in relation with the servo actuation for iris mechanism open/close.
+
+Sometimes, the machine makes very funny motions like a teddy bear snoring with bubble coming out from his nose.
+
+The material list I shared also includes the parts needed for making the machine mobile with Lipo battery, so try with that and playing with it walking around outside.
+
+
+SOURCES OF INFORMATION:
+[BUBBLE TALK](https://www.instructables.com/id/Bubble-Talk-Turn-Your-Speech-Into-Bubbles/)
+
+3. BALL BALANCING BOT : 
+
+This system holds a ball in balance on a plate. A webcam films the system and a python program analyzes the images to find the position of the ball. The python program calculates the tilting of the tray to prevent the ball from falling.
+
+A proportional-integral-derivative (PID) regulator is used to compensate the movements of the ball. The position and speed of the ball are measured by the camera and these measurements This is a great use for a servo since a standard servo motor without modifications only moves through part of a circle, and that’s all that’s needed for this project. A PID algorithm measures the distance to the ball and raises or lowers a beam to try to get the ball to the center.
+
+
+Servos like this usually operate in radio control vehicles and they are very easy to drive. A pot coupled to the shaft generates a pulse that the servo internally compares to a pulse from the microcontroller. If the pulse is wider than the reference pulse, the motor drives in one direction. If the pulse is narrower than the reference, the motor operates in the other direction. Just how much it drives depends on how much difference there is between the two pulses. When the pulses match, the servo motor stops moving. This pulse arrangement is very simple to drive from a logic output on an Arduino or other microcontrollers.
+
+The build details are a bit sparse, but you can see in the video the general layout, and she links to a similar project that inspired this one if you are looking for more details.
+
+You can do the same trick in two dimensions if you prefer. Or perhaps you’d like to try using a time of flight sensor, insteadare used by the PID regulator in the python program.
+ADVANTAGES
+•	Involves gaming and lot of human interaction.
+•	Sensors are used to a maximum extent.
+•	PID Involved mechanism.
+•	Level of accuracy is high.
+DISADVANTAGES
+•	Very sensitive to the external load.
+•	Not compatible.
+•	Very expensive.
+•	No much warranty and needs lots of maintenance.
+
+COMPONENTS USED :
+
+|ELECTRICAL  COMPONENTS	               |     MECHANICAL COMPONENTS|
+              -                                   -
+|1.	Aurdino Mega	               |    1. Wooden  board |
+|2.	Stepper Motor	               |   2. Aluminum Tube|
+|3.	PCB	                       |   3. Acrylic support parts|
+|4.	Capacitors and resistors       |  4. Nuts and bolts|
+
+
+
+4. CYMATICS :
+
+'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
+
+Vibrate the metal plate by using a tone generator.  As the pitch of the tone increases, geometric patterns will form and become more complex.
+
+Any vibrating physical system is characterized by so-called normal modes, which are the distinct ways it can vibrate (move sinusoidally in simple harmonic motion) at some fundamental frequency, along with harmonics of these modes representing entire families of vibrational patterns at mathematical multiples of each fundamental frequency. Because waves superpose, complex patterns may be built from these simple components.
+
+
+
+
+
+
+
