@@ -3,7 +3,7 @@ The very first basic step towards every successful course project involves thoro
 
 NEED STATEMENT:
 
- USELESS MACHINE:
+USELESS MACHINE:
 
 There is a need for an innovative useless machine as an entertainment source in a company work place. Company management expects the machine to aid for stress relieving of their employees. 
 
@@ -13,36 +13,36 @@ EXISTING SOLUTIONS:
 An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
 Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
                 
-                                              Fig 1
+                                           Fig 1
 ADVANTAGES: 
-•	Easy to operate.
-•	Works on battery.
-•	Mobile and compatible
-•	Proves to have cheap maintenance cost.
-DISADVANTAGES
-•	Beholds not much human interaction.
-•	Not stress relieving for all employees.
-•	Subtle material used need to handle it cautiously.
-•	No sensors installed to support human participation.
-MATERIALS USED
-Electronics components:
-•	RGB LED strip.
-•	Power supplies.
-•	Adapter.
-•	Wirings
 
-Mechanical components:
-•	Oak(Supporting Material)
-•	Measuring Tape.
-•	Double sided foam backed adhesive.
-•	Cut mirror glass.
-•	Power drill.
-•	Screws.
+* Easy to operate.
+* Works on battery.
+* Mobile and compatible
+* Proves to have cheap maintenance cost.
+
+DISADVANTAGES
+
+* Beholds not much human interaction.
+* Not stress relieving for all employees.
+* Subtle material used need to handle it cautiously.
+* No sensors installed to support human participation.
+
+MATERIALS USED
+
+|Electronics components | Mechanical components|
+|-----------------------|----------------------|
+|RGB LED strip          | Oak(Supporting Material)|
+|Power supplies         | Measuring Tape|
+|Adapter                | Double sided foam backed adhesive |
+| Wirings               | Cut mirror glass|
+|                       | Power drill|
+|                       | Screws|
 
 SOURCES OF INFORMATION
-•	https://www.wikihow.com/Make-an-Infinity-Mirror
-•	https://www.instructables.com/id/Octagonal-Infinity-Mirror-Table/
-•	https://www.google.com/search?q=infinity+desk+top+mirror&tbm=isch&tbs=simg:CAQSlwEJma6CvLFjm18aiwELEKjU2AQaBAgVCAkMCxCwjKcIGmIKYAgDEij5F4QX4gzDAZgMwgH8F80MugOuF8c1yjXNNcU11zXuPcg1yTXTNcM1GjD7AhiqzBZDOp0hKEhIlcwGdX2n6buvbm3IMHlLQlcp4EokMw5VHpau5v599_1J5SmsgBAwLEI6u_1ggaCgoICAESBGXXs5MM&sa=X&ved=0ahUKEwj0wcHZmJjgAhUM6Y8KHSnYBhIQwg4IKygA  (Fig 1)
+* https://www.wikihow.com/Make-an-Infinity-Mirror
+* https://www.instructables.com/id/Octagonal-Infinity-Mirror-Table/
+* https://www.google.com/search?q=infinity+desk+top+mirror&tbm=isch&tbs=simg:CAQSlwEJma6CvLFjm18aiwELEKjU2AQaBAgVCAkMCxCwjKcIGmIKYAgDEij5F4QX4gzDAZgMwgH8F80MugOuF8c1yjXNNcU11zXuPcg1yTXTNcM1GjD7AhiqzBZDOp0hKEhIlcwGdX2n6buvbm3IMHlLQlcp4EokMw5VHpau5v599_1J5SmsgBAwLEI6u_1ggaCgoICAESBGXXs5MM&sa=X&ved=0ahUKEwj0wcHZmJjgAhUM6Y8KHSnYBhIQwg4IKygA  (Fig 1)
 
 2.BUBBLE TALK MACHINE : 
 
@@ -91,17 +91,19 @@ Servos like this usually operate in radio control vehicles and they are very eas
 
 The build details are a bit sparse, but you can see in the video the general layout, and she links to a similar project that inspired this one if you are looking for more details.
 
-You can do the same trick in two dimensions if you prefer. Or perhaps you’d like to try using a time of flight sensor, insteadare used by the PID regulator in the python program.
+You can do the same trick in two dimensions if you prefer. Or perhaps you’d like to try using a time of flight sensor, instead are used by the PID regulator in the python program.
+
 ADVANTAGES
-•	Involves gaming and lot of human interaction.
-•	Sensors are used to a maximum extent.
-•	PID Involved mechanism.
-•	Level of accuracy is high.
+* Involves gaming and lot of human interaction.
+* Sensors are used to a maximum extent.
+* PID Involved mechanism.
+* Level of accuracy is high.
+
 DISADVANTAGES
-•	Very sensitive to the external load.
-•	Not compatible.
-•	Very expensive.
-•	No much warranty and needs lots of maintenance.
+* Very sensitive to the external load.
+* Not compatible.
+* Very expensive.
+* No much warranty and needs lots of maintenance.
 
 COMPONENTS USED :
 
