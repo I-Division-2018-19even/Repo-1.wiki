@@ -127,6 +127,8 @@ In this circuit, all parts are connected with Female - Female Dupont Cable. In o
 A servo motor uses 3 pins. Vcc and GND is essential. A PWM pin must be allocated with the servo motor. In this project, pin 13 is used.
 The sensor is an infrared sensor. The sensor uses 3 wires as well. In order to read distance from an object, the arduino neeeds to read an analog input. In this project, A7 pin is allocated.
 
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fi0.wp.com%2Fwww.open-electronics.org%2Fwp-content%2Fuploads%2F2018%2F08%2Fhungry1.jpg%3Fresize%3D620%252C466%26ssl%3D1&imgrefurl=https%3A%2F%2Fwww.open-electronics.org%2Fdiy-the-arduino-hungry-robot%2F&docid=keJ395RAQVkyDM&tbnid=DDpk6jrQe9Mo0M%3A&vet=10ahUKEwiQv5H3oZrgAhXIZSsKHaT-A0kQMwhHKAYwBg..i&w=620&h=466&bih=657&biw=1366&q=HUNGRY%20ROBOT%20AURDINO&ved=0ahUKEwiQv5H3oZrgAhXIZSsKHaT-A0kQMwhHKAYwBg&iact=mrc&uact=8
+
 Components Used
 Electrical Components
 * Aurdino nano.
