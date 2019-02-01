@@ -122,6 +122,46 @@ Vibrate the metal plate by using a tone generator.  As the pitch of the tone inc
 
 Any vibrating physical system is characterized by so-called normal modes, which are the distinct ways it can vibrate (move sinusoidally in simple harmonic motion) at some fundamental frequency, along with harmonics of these modes representing entire families of vibrational patterns at mathematical multiples of each fundamental frequency. Because waves superpose, complex patterns may be built from these simple components.
 
+PAPER HUNGARY ROBOT
+ 
+It is a funny useless robot which engulfs whatever you load in its hand. It is aurdino based small robot which works on the battery.
+Mechanism Circuit data 
+In this circuit, all parts are connected with Female - Female Dupont Cable. In order to save space in the robot, we need to cut and re-wire manually.
+A servo motor uses 3 pins. Vcc and GND is essential. A PWM pin must be allocated with the servo motor. In this project, pin 13 is used.
+The sensor is an infrared sensor. The sensor uses 3 wires as well. In order to read distance from an object, the arduino neeeds to read an analog input. In this project, A7 pin is allocated.
+Components Used
+ Electrical Components
+1	 Aurdino nano
+
+2	 PiMill MG90S Metal Gear Micro Servo
+
+3	 Adafruit infrared distance sensor
+
+4	 Pack of self-locking white nylon cable zip ties
+
+5	 Dupont female-to-female breadboard jumper wire ribbon cables
+
+6	 uxcell Hexagon Socket Cap Head Self Tapping Screws Fasteners M  2x8mm
+
+ADAVANTAGES
+•	Very interactive makes customer to feel no bore.
+•	Attractive physical appereance.
+•	Indicates, when the container gets filled
+•	Drives an ethical issue to keep the environment clean. 
+DISADVANTAGES:
+•	Very fragile
+•	Needs to be charged after short duration.
+•	Needs lots of maintance.
+SCOURCES OF INFORMATION
+https://www.instructables.com/id/HUNGRY-ROBOT-Eating-Robot-3D-PRINTER-ARDUINO-SENSO/
+https://i0.wp.com/www.open-electronics.org/wp-content/uploads/2018/08/hungry1.jpg?w=628&ssl=1
+
+
+
+
+
+
+
 
 
 
