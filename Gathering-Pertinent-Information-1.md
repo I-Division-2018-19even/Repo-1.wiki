@@ -1,13 +1,11 @@
-INTRODUCTION:
+# INTRODUCTION:
 The very first basic step towards every successful course project involves thorough literature survey.So below are some of the existing solutions and basic prerequisites to our need statement which is as mentioned below:
 
-NEED STATEMENT:
-
-USELESS MACHINE:
+# NEED STATEMENT - USELESS MACHINE :
 
 There is a need for an innovative useless machine as an entertainment source in a company work place. Company management expects the machine to aid for stress relieving of their employees. 
 
-EXISTING SOLUTIONS:
+# EXISTING SOLUTIONS -
 
  # 1) INFINITY MIRROR : 
 An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
