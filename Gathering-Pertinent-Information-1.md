@@ -115,7 +115,7 @@ COMPONENTS USED :
 
    _If you want to find the secrets of the universe, then think in terms of energy, frequency and vibration._
                                                                                                     
-                                                                                                   - **Nikola Tesla**
+                                                                                                   -** Nikola Tesla**
 
 'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
 
@@ -162,7 +162,8 @@ SOURCES OF INFORMATION :
 # BASIC PREREQUISITES : 
  Some of the basic prerequisites in the course of building our model are : 
 
-## 1. ARDUINO: 
+## 1. Arduino:
+ 
     Arduino is a must in every basic mechatronic project. Arduino is an open source computer hardware and software company, project and user community that designs and manufactures microcontroller - based kits for building systems consisting of digital devices, interactive objects that can sense and control in the physical world.
  
     The Arduino platform has become quite popular with people just starting out with electronics, and for good reason. Unlike most previous programmable circuit boards, the Arduino does not need a separate piece of hardware (called a programmer) in order to load new code onto the board – you can simply use a USB cable. Additionally, the Arduino IDE uses a simplified version of C++, making it easier to learn to program. Finally, Arduino provides a standard form factor that breaks out the functions of the micro-controller into a more accessible package. 
@@ -173,8 +174,9 @@ SOURCES OF INFORMATION :
 
 For everything from robots and a heating pad hand warming blanket to honest fortune-telling machines, and even a Dungeons and Dragons dice-throwing gauntlet, the Arduino can be used as the brains behind almost any electronics project.
 
-SOURCES OF INFORMATION : 
+## SOURCES OF INFORMATION : 
  1.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=24&cad=rja&uact=8&ved=2ahUKEwjQmazt6JzgAhUSWX0KHZgPBrEQFjAXegQICxAB&url=https%3A%2F%2Flearn.sparkfun.com%2Ftutorials%2Fwhat-is-an-arduino%2Fall&usg=AOvVaw3GpkTBaJ2q9Asue0UZUBB_
+
  2.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=32&cad=rja&uact=8&ved=2ahUKEwjQmazt6JzgAhUSWX0KHZgPBrEQFjAfegQIDhAB&url=https%3A%2F%2Fwww.techopedia.com%2Fdefinition%2F27874%2Farduino&usg=AOvVaw23WECS2ivGFDAM34XTQyEa
 
 
