@@ -202,43 +202,37 @@ _AC Servo motor_ :
 
 AC servo motor is an AC motor that includes encoder is used with controllers for giving closed loop control and feedback. This motor can be placed to high accuracy and also controlled precisely as compulsory for the applications. Frequently these motors have higher designs of tolerance or better bearings and some simple designs also use higher voltages in order to accomplish greater torque. Applications of an AC motor mainly involve in automation, robotics, CNC machinery, and other applications a high level of precision and needful versatility.
 
-3.SENSORS : 
+## 3.SENSORS : 
 
 Sensors are sophisticated devices that are frequently used to detect and respond to electrical or optical signals. A Sensor converts the physical parameter (for example:  temperature, blood pressure, humidity, speed, etc.) into a signal which can be measured electrically. Let’s explain the example of temperature. The mercury in the glass thermometer expands and contracts the liquid to convert the measured temperature which can be read by a viewer on the calibrated glass tube
 
-Criteria to choose a Sensor
-There are certain features which have to be considered when we choose a sensor. They are as given below:
-1.     Accuracy
-2.     Environmental condition - usually has limits for temperature/ humidity
-3.     Range - Measurement limit of sensor
-4.     Calibration - Essential for most of the measuring devices as the readings changes with time
-5.     Resolution - Smallest increment detected by the sensor
-6.     Cost
-7.     Repeatability - The reading that varies is repeatedly measured under the same environment 
+**Criteria to choose a Sensor**
 
+There are certain features which have to be considered when we choose a sensor. They are as given below:
  
-Classification of Sensors
+1. Accuracy
+2. Environmental condition - usually has limits for temperature/ humidity 
+3. Range - Measurement limit of sensor
+4. Calibration - Essential for most of the measuring devices as the readings changes with time
+5. Resolution - Smallest increment detected by the sensor
+6. Cost
+7. Repeatability - The reading that varies is repeatedly measured under the same environment 
+
+**Classification of Sensors** : 
+
 The sensors are classified into the following criteria:
-1.     Primary Input quantity (Measurand)
-2.     Transduction principles (Using physical and chemical effects)
-3.     Material and Technology
-4.     Property
-5.     Application
- 
+
+1. Primary Input quantity (Measurand)
+2. Transduction principles (Using physical and chemical effects)
+3. Material and Technology
+4. Property
+5. Application
+
 Transduction principle is the fundamental criteria which are followed for an efficient approach. Usually, material and technology criteria are chosen by the development engineering group.
  
-Classification based on property is as given below:
-·        Temperature - Thermistors, thermocouples, RTD’s, IC and many more.
-·        Pressure - Fibre optic, vacuum, elastic liquid based manometers, LVDT, electronic.
-·        Flow - Electromagnetic, differential pressure, positional displacement, thermal mass, etc.
-·        Level Sensors - Differential pressure, ultrasonic radio frequency, radar, thermal displacement, etc.
-·        Proximity and displacement - LVDT, photoelectric, capacitive, magnetic, ultrasonic.
-·        Biosensors - Resonant mirror, electrochemical, surface Plasmon resonance, Light addressable potentio-metric.  
-·        Image - Charge coupled devices, CMOS
-·        Gas and chemical - Semiconductor, Infrared, Conductance, Electrochemical.
-·        Acceleration - Gyroscopes,     Accelerometers.
-·        Others - Moisture, humidity sensor, Speed sensor, mass, Tilt sensor, force, viscosity.
- 
+
+
+
 
 
 
