@@ -178,9 +178,67 @@ For everything from robots and a heating pad hand warming blanket to honest fort
 
  2.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=32&cad=rja&uact=8&ved=2ahUKEwjQmazt6JzgAhUSWX0KHZgPBrEQFjAfegQIDhAB&url=https%3A%2F%2Fwww.techopedia.com%2Fdefinition%2F27874%2Farduino&usg=AOvVaw23WECS2ivGFDAM34XTQyEa
 
+## 2.Servo motor : 
 
+Servo implies an error sensing feedback control which is utilized to correct the performance of a system. It also requires a generally sophisticated controller, often a dedicated module designed particularly for use with servomotors. Servo motors are DC motors that allows for precise control of angular position. They are actually DC motors whose speed is slowly lowered by the gears. The servo motors usually have a revolution cutoff from 90° to 180°. A few servo motors also have revolution cutoff of 360° or more. But servo motors do not rotate constantly. Their rotation is limited in between the fixed angles.
 
+The servo motor is actually an assembly of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit. The DC motor is connected with a gear mechanism which provides feedback to a position sensor which is mostly a potentiometer. From the gear box, the output of the motor is delivered via servo spline to the servo arm. For standard servo motors, the gear is normally made up of plastic whereas for high power servos, the gear is made up of metal.
 
+A servo motor consists of three wires- a black wire connected to ground, a white/yellow wire connected to control unit and a red wire connected to power supply.
+
+The function of the servo motor is to receive a control signal that represents a desired output position of the servo shaft and apply power to its DC motor until its shaft turns to that position.
+
+It uses the position sensing device to figure out the rotational position of the shaft, so it knows which way the motor must turn to move the shaft to the instructed position. The shaft commonly does not rotate freely around similar to a DC motor, however rather can just turn 200 degrees.
+
+_Types of servo motor_ : 
+
+Servo motors are classified into different types based on their application, such as AC servo motor, DC servo motor, brushless DC servo motor, positional rotation, continuous rotation and linear servo motor etc. Typical servo motors comprise of three wires namely, power control and ground. The shape and size of these motors depend on their applications. RC servo motor is the most common type of servo motor used in hobby applications, robotics due to their simplicity, affordability and reliability of control by microprocessors.
+
+ _DC Servo Motor_:
+
+The motor which is used as a DC servo motor generally have a separate DC source in the field of winding & armature winding. The control can be archived either by controlling the armature current or field current. Field control includes some particular advantages over armature control. In the same way armature control includes some advantages over field control. Based on the applications the control should be applied to the DC servo motor. DC servo motor provides very accurate and also fast respond to start or stop command signals due to the low armature inductive reactance. DC servo motors are used in similar equipments and computerized numerically controlled machines.
+
+_AC Servo motor_ : 
+
+AC servo motor is an AC motor that includes encoder is used with controllers for giving closed loop control and feedback. This motor can be placed to high accuracy and also controlled precisely as compulsory for the applications. Frequently these motors have higher designs of tolerance or better bearings and some simple designs also use higher voltages in order to accomplish greater torque. Applications of an AC motor mainly involve in automation, robotics, CNC machinery, and other applications a high level of precision and needful versatility.
+
+3.SENSORS : 
+
+Sensors are sophisticated devices that are frequently used to detect and respond to electrical or optical signals. A Sensor converts the physical parameter (for example:  temperature, blood pressure, humidity, speed, etc.) into a signal which can be measured electrically. Let’s explain the example of temperature. The mercury in the glass thermometer expands and contracts the liquid to convert the measured temperature which can be read by a viewer on the calibrated glass tube
+
+Criteria to choose a Sensor
+There are certain features which have to be considered when we choose a sensor. They are as given below:
+1.     Accuracy
+2.     Environmental condition - usually has limits for temperature/ humidity
+3.     Range - Measurement limit of sensor
+4.     Calibration - Essential for most of the measuring devices as the readings changes with time
+5.     Resolution - Smallest increment detected by the sensor
+6.     Cost
+7.     Repeatability - The reading that varies is repeatedly measured under the same environment 
+
+ 
+Classification of Sensors
+The sensors are classified into the following criteria:
+1.     Primary Input quantity (Measurand)
+2.     Transduction principles (Using physical and chemical effects)
+3.     Material and Technology
+4.     Property
+5.     Application
+ 
+Transduction principle is the fundamental criteria which are followed for an efficient approach. Usually, material and technology criteria are chosen by the development engineering group.
+ 
+Classification based on property is as given below:
+·        Temperature - Thermistors, thermocouples, RTD’s, IC and many more.
+·        Pressure - Fibre optic, vacuum, elastic liquid based manometers, LVDT, electronic.
+·        Flow - Electromagnetic, differential pressure, positional displacement, thermal mass, etc.
+·        Level Sensors - Differential pressure, ultrasonic radio frequency, radar, thermal displacement, etc.
+·        Proximity and displacement - LVDT, photoelectric, capacitive, magnetic, ultrasonic.
+·        Biosensors - Resonant mirror, electrochemical, surface Plasmon resonance, Light addressable potentio-metric.  
+·        Image - Charge coupled devices, CMOS
+·        Gas and chemical - Semiconductor, Infrared, Conductance, Electrochemical.
+·        Acceleration - Gyroscopes,     Accelerometers.
+·        Others - Moisture, humidity sensor, Speed sensor, mass, Tilt sensor, force, viscosity.
+ 
 
 
 
