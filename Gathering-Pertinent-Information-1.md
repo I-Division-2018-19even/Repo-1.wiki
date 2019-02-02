@@ -10,7 +10,9 @@ _There is a need for an innovative useless machine as an entertainment source in
 # 1)INFINITY MIRROR :
  
 An infinity mirror is a magical illusion mirror that gives a perception of great depth to a very thin mirror array. The perceived depth can be very many feet even though the mirror may not be actually deeper than a couple of inches.
-Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion. 
+Basically it is really useless, but what predominantly it serves is only entertainment. The type of illusion it creates will truly be the source of admiration and attraction. The employees, who most are irritated with the company chores, may enjoy its essence of lighting and illusion.
+
+![c](https://i.ytimg.com/vi/sAPGw0SD1DE/maxresdefault.jpg) 
                 
                                            Fig 1
 ADVANTAGES : 
@@ -26,6 +28,8 @@ DISADVANTAGES :
 * Not stress relieving for all employees.
 * Subtle material used need to handle it cautiously.
 * No sensors installed to support human participation.
+
+![b](https://i.ytimg.com/vi/QUbJBKnJW10/maxresdefault.jpg)
 
 MATERIALS USED : 
 
@@ -47,6 +51,7 @@ SOURCES OF INFORMATION
 
 A word and shape of 'bubble' were used as a graphic convention describing a imaginary form of speech and thought of characters in comic books. Inspired from those metaphors of bubble, I introduce an interactive art/ toy project representing the ephemeral and intangible properties of human's communication.
 
+![a](https://cdn.instructables.com/FQO/R3W4/JQGYGPVP/FQOR3W4JQGYGPVP.LARGE.jpg)
 
 Once speech is shouted out from a speaker, the sound of speech never lasts and it lost its meaning unless there is a listener. Even if the speech is heard by someone, the message will be forgotten as time goes. The shapeless, intangible, and invisible speech is transformed into a semi-tangible yet still insubstantial form of visible bubble. To present this art concept, I created a bubble machine that provides person-to-person and person-to-space interaction.
 
@@ -57,7 +62,7 @@ The floating bubble represents the subtle state of a message from interpersonal 
 **Iris Mechanism** :
 
 Inspired by the amazing great work The CNC Bubble Iris by Gordon Kirkwood, this project introduces the way to build a bubble iris machine in smaller and mobile size using 3D printer and Laser cutter, and shows you to make it interactive to your speech.
-
+![a](https://cdn.instructables.com/F1L/P3BW/JQGYGOGQ/F1LP3BWJQGYGOGQ.LARGE.jpg)
 Here is the link for the materials used to build a iris bubble machine.
 
 [MATERIALS LIST] : 
@@ -85,6 +90,7 @@ A proportional-integral-derivative (PID) regulator is used to compensate the mov
 
 
 Servos like this usually operate in radio control vehicles and they are very easy to drive. A pot coupled to the shaft generates a pulse that the servo internally compares to a pulse from the microcontroller. If the pulse is wider than the reference pulse, the motor drives in one direction. If the pulse is narrower than the reference, the motor operates in the other direction. Just how much it drives depends on how much difference there is between the two pulses. When the pulses match, the servo motor stops moving. This pulse arrangement is very simple to drive from a logic output on an Arduino or other microcontrollers.
+![m](https://i.ytimg.com/vi/j4OmVLc_oDw/maxresdefault.jpg)
 
 The build details are a bit sparse, but you can see in the video the general layout, and she links to a similar project that inspired this one if you are looking for more details.
 
@@ -101,6 +107,7 @@ DISADVANTAGES :
 * Not compatible.
 * Very expensive.
 * No much warranty and needs lots of maintenance.
+![z](https://hackster.imgix.net/uploads/image/file/153653/IMG_20160512_192858_HDR.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
 COMPONENTS USED :
 
@@ -119,8 +126,10 @@ COMPONENTS USED :
 'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
 
 Vibrate the metal plate by using a tone generator.  As the pitch of the tone increases, geometric patterns will form and become more complex.
+![o](https://doorofperception.com/wp-content/uploads/doorofperception.com-cymatics-chladni-23.jpg)
 
 Any vibrating physical system is characterized by so-called normal modes, which are the distinct ways it can vibrate (move sinusoidally in simple harmonic motion) at some fundamental frequency, along with harmonics of these modes representing entire families of vibrational patterns at mathematical multiples of each fundamental frequency. Because waves superpose, complex patterns may be built from these simple components.
+http://3.bp.blogspot.com/-dNrIYhtuP7U/TWUnt-1VuOI/AAAAAAAAAD0/tq83IIwFMEc/w1200-h630-p-k-no-nu/cymatics1.jpg
 
 # 5) PAPER HUNGRY ROBOT:
  
@@ -129,6 +138,7 @@ Mechanism Circuit data
 In this circuit, all parts are connected with Female - Female Dupont Cable. In order to save space in the robot, we need to cut and re-wire manually.
 A servo motor uses 3 pins. Vcc and GND is essential. A PWM pin must be allocated with the servo motor. In this project, pin 13 is used.
 The sensor is an infrared sensor. The sensor uses 3 wires as well. In order to read distance from an object, the arduino neeeds to read an analog input. In this project, A7 pin is allocated.
+![g](https://static1.squarespace.com/static/577cbb2cebbd1aa40eef22a0/5b35f89a0e2e720f5f22704c/5b35f89a562fa7394ac774c6/1530263730581/Hungry+Robot+%281%29.jpg)
 
 Components Used
 Electrical Components
@@ -138,6 +148,8 @@ Electrical Components
 * Pack of self-locking white nylon cable zip ties
 * Dupont female-to-female breadboard jumper wire ribbon cables
 * uxcell Hexagon Socket Cap Head Self Tapping Screws Fasteners M  2x8mm
+![e](https://cdn.instructables.com/F5C/USN7/JEST2ECL/F5CUSN7JEST2ECL.LARGE.jpg)
+
 
 ADVANTAGES:
 
@@ -165,6 +177,8 @@ SOURCES OF INFORMATION :
  Arduino is a must in every basic mechatronic project. Arduino is an open source computer hardware and software company, project and user community that designs and manufactures microcontroller - based kits for building systems consisting of digital devices, interactive objects that can sense and control in the physical world.
  
  The Arduino platform has become quite popular with people just starting out with electronics, and for good reason. Unlike most previous programmable circuit boards, the Arduino does not need a separate piece of hardware (called a programmer) in order to load new code onto the board – you can simply use a USB cable. Additionally, the Arduino IDE uses a simplified version of C++, making it easier to learn to program. Finally, Arduino provides a standard form factor that breaks out the functions of the micro-controller into a more accessible package. 
+
+![a](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
   
   **WHAT DOES IT DO** ?
 
@@ -180,6 +194,8 @@ For everything from robots and a heating pad hand warming blanket to honest fort
 ## 2.Servo motor : 
 
 Servo implies an error sensing feedback control which is utilized to correct the performance of a system. It also requires a generally sophisticated controller, often a dedicated module designed particularly for use with servomotors. Servo motors are DC motors that allows for precise control of angular position. They are actually DC motors whose speed is slowly lowered by the gears. The servo motors usually have a revolution cutoff from 90° to 180°. A few servo motors also have revolution cutoff of 360° or more. But servo motors do not rotate constantly. Their rotation is limited in between the fixed angles.
+
+![m](https://4.imimg.com/data4/PN/IM/MY-11936130/sg90-9g-servo-motor-250x250.jpg)
 
 The servo motor is actually an assembly of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit. The DC motor is connected with a gear mechanism which provides feedback to a position sensor which is mostly a potentiometer. From the gear box, the output of the motor is delivered via servo spline to the servo arm. For standard servo motors, the gear is normally made up of plastic whereas for high power servos, the gear is made up of metal.
 
@@ -209,6 +225,9 @@ AC servo motor is an AC motor that includes encoder is used with controllers for
 ## 3.SENSORS : 
 
 Sensors are sophisticated devices that are frequently used to detect and respond to electrical or optical signals. A Sensor converts the physical parameter (for example:  temperature, blood pressure, humidity, speed, etc.) into a signal which can be measured electrically. Let’s explain the example of temperature. The mercury in the glass thermometer expands and contracts the liquid to convert the measured temperature which can be read by a viewer on the calibrated glass tube
+
+![k](https://5.imimg.com/data5/XP/RS/MY-9380557/sensors-250x250.jpg)
+
 
 **Criteria to choose a Sensor**
 
