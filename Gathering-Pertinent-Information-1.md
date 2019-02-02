@@ -54,7 +54,7 @@ The machine has a iris mechanism that varies its outlet size reacting to your sp
 
 The floating bubble represents the subtle state of a message from interpersonal communications that lies in the middle of real and digital world. Also, it creates a few seconds of delay until it explodes, through which we like to say that it is never possible to have a real-time synchronized communication between two people even in a same space due to the limit of human perceptions.
 
-Iris Mechanism :
+**Iris Mechanism** :
 
 Inspired by the amazing great work The CNC Bubble Iris by Gordon Kirkwood, this project introduces the way to build a bubble iris machine in smaller and mobile size using 3D printer and Laser cutter, and shows you to make it interactive to your speech.
 
@@ -112,6 +112,10 @@ COMPONENTS USED :
 |Capacitors and resistors |   Nuts and bolts        |
                  
 # 4) CYMATICS:
+
+   _If you want to find the secrets of the universe, then think in terms of energy, frequency and vibration._
+                                                                                                    
+                                                                                                   - **Nikola Tesla**
 
 'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
 
