@@ -159,6 +159,23 @@ SOURCES OF INFORMATION :
 * https://i0.wp.com/www.open-electronics.org/wp-content/uploads/2018/08/hungry1.jpg?w=628&ssl=1
 
 
+# BASIC PREREQUISITES : 
+ Some of the basic prerequisites in the course of building our model are : 
+
+## 1. ARDUINO: 
+    Arduino is a must in every basic mechatronic project. Arduino is an open source computer hardware and software company, project and user community that designs and manufactures microcontroller - based kits for building systems consisting of digital devices, interactive objects that can sense and control in the physical world.
+ 
+    The Arduino platform has become quite popular with people just starting out with electronics, and for good reason. Unlike most previous programmable circuit boards, the Arduino does not need a separate piece of hardware (called a programmer) in order to load new code onto the board – you can simply use a USB cable. Additionally, the Arduino IDE uses a simplified version of C++, making it easier to learn to program. Finally, Arduino provides a standard form factor that breaks out the functions of the micro-controller into a more accessible package. 
+  
+  **WHAT DOES IT DO** ?
+
+  The Arduino hardware and software was designed for artists, designers, hobbyists, hackers, newbies, and anyone interested in creating interactive objects or environments. Arduino can interact with buttons, LEDs, motors, speakers, GPS units, cameras, the internet, and even your smart-phone or your TV! This flexibility combined with the fact that the Arduino software is free, the hardware boards are pretty cheap, and both the software and hardware are easy to learn has led to a large community of users who have contributed code and released instructions for a huge variety of Arduino-based projects.
+
+For everything from robots and a heating pad hand warming blanket to honest fortune-telling machines, and even a Dungeons and Dragons dice-throwing gauntlet, the Arduino can be used as the brains behind almost any electronics project.
+
+SOURCES OF INFORMATION : 
+ 1.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=24&cad=rja&uact=8&ved=2ahUKEwjQmazt6JzgAhUSWX0KHZgPBrEQFjAXegQICxAB&url=https%3A%2F%2Flearn.sparkfun.com%2Ftutorials%2Fwhat-is-an-arduino%2Fall&usg=AOvVaw3GpkTBaJ2q9Asue0UZUBB_
+ 2.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=32&cad=rja&uact=8&ved=2ahUKEwjQmazt6JzgAhUSWX0KHZgPBrEQFjAfegQIDhAB&url=https%3A%2F%2Fwww.techopedia.com%2Fdefinition%2F27874%2Farduino&usg=AOvVaw23WECS2ivGFDAM34XTQyEa
 
 
 
