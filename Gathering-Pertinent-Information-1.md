@@ -114,7 +114,6 @@ COMPONENTS USED :
 # 4) CYMATICS:
 
    _If you want to find the secrets of the universe, then think in terms of energy, frequency and vibration._
-                                                                                                    
                                                                                                    -**Nikola Tesla**
 
 'Cymatics' is the science of visualizing audio frequencies.Typically the surface of a plate, diaphragm or membrane is vibrated, and regions of maximum and minimum displacement are made visible in a thin coating of particles, paste or liquid.Different patterns emerge in the excitatory medium depending on the geometry of the plate and the driving frequency.
