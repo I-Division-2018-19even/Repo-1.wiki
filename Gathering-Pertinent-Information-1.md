@@ -201,6 +201,11 @@ _AC Servo motor_ :
 
 AC servo motor is an AC motor that includes encoder is used with controllers for giving closed loop control and feedback. This motor can be placed to high accuracy and also controlled precisely as compulsory for the applications. Frequently these motors have higher designs of tolerance or better bearings and some simple designs also use higher voltages in order to accomplish greater torque. Applications of an AC motor mainly involve in automation, robotics, CNC machinery, and other applications a high level of precision and needful versatility.
 
+## SOURCES OF INFORMATION : 
+1.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=19&cad=rja&uact=8&ved=2ahUKEwib2b7z6pzgAhXTbX0KHcuXCCYQFjASegQIChAB&url=https%3A%2F%2Fwww.elprocus.com%2Fservo-motor%2F&usg=AOvVaw0TK1fthmXz4NLHJg8XEUZE
+
+2.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&cad=rja&uact=8&ved=2ahUKEwib2b7z6pzgAhXTbX0KHcuXCCYQFjATegQIDhAB&url=https%3A%2F%2Fwww.edgefx.in%2Fservo-motor-types-and-working-principle%2F&usg=AOvVaw1X6lHXtHfa4bLVVOwZHcFu
+
 ## 3.SENSORS : 
 
 Sensors are sophisticated devices that are frequently used to detect and respond to electrical or optical signals. A Sensor converts the physical parameter (for example:  temperature, blood pressure, humidity, speed, etc.) into a signal which can be measured electrically. Let’s explain the example of temperature. The mercury in the glass thermometer expands and contracts the liquid to convert the measured temperature which can be read by a viewer on the calibrated glass tube
@@ -228,6 +233,11 @@ The sensors are classified into the following criteria:
 5. Application
 
 Transduction principle is the fundamental criteria which are followed for an efficient approach. Usually, material and technology criteria are chosen by the development engineering group.
+
+## SOURCES OF INFORMATION : 
+1.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=13&cad=rja&uact=8&ved=2ahUKEwjlt6Da7JzgAhWZb30KHThwBg0QFjAMegQIDBAB&url=https%3A%2F%2Fwww.engineersgarage.com%2Farticles%2Fsensors&usg=AOvVaw3Z_ep8vsuvSVWO_8Tkk2ab
+
+2.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=2ahUKEwjlt6Da7JzgAhWZb30KHThwBg0QFjACegQIBhAK&url=https%3A%2F%2Fwww.engineersgarage.com%2Farticles%2Fsensors&usg=AOvVaw3Z_ep8vsuvSVWO_8Tkk2ab
  
 
 
