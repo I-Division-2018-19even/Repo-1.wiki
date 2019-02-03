@@ -11,7 +11,7 @@
 |      | entertainment?                             |                     |  It should be IT industry oriented |                                  |      |                                            |                     |  Music and gaming must be included |
 |2.    |Which type of industry is it going to be    |Software.            |  Interaction to the human stimulus |                               |      |                                            |                     |   is necessary.                    |
 |      |installed in?                               |                     |  Machine should for age group      |                              |      |                                            |                     |     between 25-50                  |
-|3.    |Must it respond to human stimulus or        |Yes.                 |                                    |
+|3.    |Must it respond to human stimulus or        |Yes.                 | It should be portable              |                      |
 |      | interaction?                               |                     |                                    |
 |4.    |What is the age group of employees using    |25 to 50 years.      |                                    |
 |      |it?                                         |                     |                                    |
@@ -35,3 +35,56 @@
 |      |                                            | and user friendly.  |                                    |  
 |14.   |Is any learning expected?                   |No.                  |                                    |
 |15.   |Any color specification?                    |Bright colors.       |                                    |
+
+
+
+
+# LIST OF OBJECTIVES
+
+1.Stress relieving
+
+2.Portable
+
+3.Type of industry
+
+4.Human Interaction
+
+# PROBLEM DEFINITION VERSION 1.1
+
+"Design a portable and stress relieving useless machine.It should be fitted to It industry.Must enable sensors to 
+
+to support human interaction"
+
+## LIST OF CONSTRAINTS
+
+1.Maximum weight
+
+2.Cost
+
+3.Duration of working
+
+# PROBLEM DEFINITION VERSION 1.2
+
+"Design a portable and stress relieving useless machine.It should be fitted to It industry.Must enable sensors to 
+
+to support human interaction.It should not exceed weight of 5kg. It should not cost more than 4000 rupees.It's duration of 
+
+working and interaction must be under human control. "
+
+## LIST OF FUNCTIONS
+
+1.It should be mobile and do some actions.
+
+2.It should respond to human stimulus.
+
+3.It should include functions which support human entertainment and stress relieving.
+
+# PROBLEM DEFINITION VERSION 1.3
+
+"Design a portable and stress relieving useless machine.It should be fitted to It industry.Must enable sensors to 
+
+to support human interaction.It should not exceed weight of 5kg. It should not cost more than 4000 rupees.It's duration of 
+
+working and interaction must be under human control.It should be movable on human control and respond to human stimulus.
+
+It should include functions which support human entertainment and stress relieving. "
