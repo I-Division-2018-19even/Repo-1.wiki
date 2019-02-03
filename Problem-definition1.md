@@ -7,9 +7,9 @@
 
 |Sl.No:|Questions such as:                          |Answers:             |This question helps the designer to:|                                                                             
 |------|--------------------------------------------|---------------------|------------------------------------|
-|1.    |What are your interests in the arena of     |Music, gaming.       |                                    |
+|1.    |What are your interests in the arena of     |Music, gaming.       |**Establish objectives**                |                   
 |      | entertainment?                             |                     |                                    |
-|2.    |Which type of industry is it going to be    |Software.            |**Establish objectives**            |
+|2.    |Which type of industry is it going to be    |Software.            |                                    |
 |      |installed in?                               |                     |                                    |
 |3.    |Must it respond to human stimulus or        |Yes.                 |                                    |
 |      | interaction?                               |                     |                                    |
