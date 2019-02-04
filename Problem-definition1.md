@@ -5,8 +5,8 @@
 
 **3. CLIENT** : _Prof.Madhu Asundi_
 
-|Sl.No:|Questions such as:                          |Answers:             |This question helps the designer to Establish |                                                                             
-|------|--------------------------------------------|---------------------|------------------------------------|
+|Sl.No:|Questions such as: |Answers: |This question helps the designer to Establish |                                                                             
+|------|-------------------|---------|----------------------------------------------|
 |1.|What are your interests in the arena of entertainment? |Music, gaming. |**objectives** |                   
 |2.|Which type of industry is it going to be installed in? |Software.| **objectives** |                                                                                                            
 |3.|Must it respond to human stimulus or  interaction? |Yes. |  **objectives** |            
@@ -68,6 +68,8 @@
 
 3.Duration of working
 
+4.Storage capacity
+ 
 # PROBLEM DEFINITION VERSION 1.2
 
 "Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. "
@@ -79,6 +81,8 @@
 2.It should respond to human stimulus.
 
 3.It should include functions which support human entertainment and stress relieving.
+
+4. It must be operable  in IT industries.
 
 # PROBLEM DEFINITION VERSION 1.3
 
