@@ -34,7 +34,7 @@
 |1.| Based on the cost of the competing machines in the market|Cost of the machine should be between 3000 to 4000 |
 |2.| Based on the size of the available machines in the market| About 1 foot |
 |3.| Based on the expected functioning time of the available machines in the market |1 to 2 hours |
-|4.| Based on the balancing weight of the available machines in the market | 8 to 10 grams |
+|4.| Based on the lifting weight of the available machines in the market | 20 to 25 grams |
 
 # Pairwise comparison table:
 
