@@ -36,8 +36,7 @@
 
 # PROBLEM DEFINITION VERSION 1.1
 
-"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors  
-to support human interaction."
+"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors to support human interaction."
 
 ## LIST OF CONSTRAINTS
 
@@ -49,8 +48,7 @@ to support human interaction."
 
 # PROBLEM DEFINITION VERSION 1.2
 
-"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors  
-to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. "
+"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. "
 
 ## LIST OF FUNCTIONS
 
