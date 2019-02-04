@@ -5,23 +5,23 @@
 
 **3. CLIENT** : _Prof.Madhu Asundi_
 
-|Sl.No:|Questions such as:                          |Answers:             |This question helps the designer to:|                                                                             
+|Sl.No:|Questions such as:                          |Answers:             |This question helps the designer to Establish |                                                                             
 |------|--------------------------------------------|---------------------|------------------------------------|
-|1.|What are your interests in the arena of entertainment? |Music, gaming. |**Establish objectives** |                   
-|2.|Which type of industry is it going to be installed in? |Software.  |                                                                                                             
-|3.|Must it respond to human stimulus or  interaction? |Yes. |              
-|4.|What is the age group of employees using it? |25 to 50 years. ||
-|5.|What can be the maximum weight of the machine? |It must not exceed 5 kg. |**Establish constraints** |                       
-|6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  || 
-|7.|How many employees can use it at a time?    |One to many.         ||
-|8.|What are the safety concerns to be followed? |It must be harmless  ||
-|9.|Must it involve the continuous interaction  of the user?|Not necessarily.     |**Establish functions** |                                                                            
-|10.|Should it be mobile? |Yes.| |                                                                                                            
-|11.|What must be the duration of entertainment?|According to the time allotted by the company.||
-|12.|What type of stimulus must it respond to? |Touch.| |
-|13.|What other features are expected? |It should aid in stress relieving and user friendly.|| 
-|14.|Is any learning expected? |No. ||
-|15.|Any color specification? |Bright colors.| |
+|1.|What are your interests in the arena of entertainment? |Music, gaming. |** objectives** |                   
+|2.|Which type of industry is it going to be installed in? |Software.| ** objectives** |                                                                                                            
+|3.|Must it respond to human stimulus or  interaction? |Yes. |  ** objectives** |            
+|4.|What is the age group of employees using it? |25 to 50 years. |** objectives** |
+|5.|What can be the maximum weight of the machine? |It must not exceed 5 kg. |**constraints** |                       
+|6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
+|7.|How many employees can use it at a time?    |One to many. |**constraints** | 
+|8.|What are the safety concerns to be followed? |It must be harmless  |**constraints** | 
+|9.|Must it involve the continuous interaction  of the user?|Not necessarily.     |**functions** |                                                                            
+|10.|Should it be mobile? |Yes.| **functions** |                                                                                                            
+|11.|What must be the duration of entertainment?|According to the time allotted by the company.|**functions** |
+|12.|What type of stimulus must it respond to? |Touch.| **functions** |
+|13.|What other features are expected? |It should aid in stress relieving and user friendly.|**functions** | 
+|14.|Is any learning expected? |No. |**functions** |
+|15.|Any color specification? |Bright colors.|**functions** |
 
 #1.1 IDENTIFY CLIENT'S OBJECTIVES 
     Basic survey and customer's interaction:
