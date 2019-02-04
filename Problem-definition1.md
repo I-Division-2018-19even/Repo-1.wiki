@@ -77,11 +77,11 @@
 
 ## LIST OF FUNCTIONS
 
-1.It should be mobile and do some actions.
+1.It should include functions which support human entertainment and stress relieving.
 
 2.It should respond to human stimulus.
 
-3.It should include functions which support human entertainment and stress relieving.
+3.It should be mobile and do some actions.
 
 4.It must be operable  in IT industries.
 
