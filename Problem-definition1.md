@@ -7,10 +7,10 @@
 
 |Sl.No:|Questions such as:                          |Answers:             |This question helps the designer to Establish |                                                                             
 |------|--------------------------------------------|---------------------|------------------------------------|
-|1.|What are your interests in the arena of entertainment? |Music, gaming. |** objectives** |                   
-|2.|Which type of industry is it going to be installed in? |Software.| ** objectives** |                                                                                                            
-|3.|Must it respond to human stimulus or  interaction? |Yes. |  ** objectives** |            
-|4.|What is the age group of employees using it? |25 to 50 years. |** objectives** |
+|1.|What are your interests in the arena of entertainment? |Music, gaming. |**objectives** |                   
+|2.|Which type of industry is it going to be installed in? |Software.| **objectives** |                                                                                                            
+|3.|Must it respond to human stimulus or  interaction? |Yes. |  **objectives** |            
+|4.|What is the age group of employees using it? |25 to 50 years. |**objectives** |
 |5.|What can be the maximum weight of the machine? |It must not exceed 5 kg. |**constraints** |                       
 |6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
 |7.|How many employees can use it at a time?    |One to many. |**constraints** | 
