@@ -23,8 +23,9 @@
 |14.|Is any learning expected? |No. |**functions** |
 |15.|Any color specification? |Bright colors.|**functions** |
 
-#1.1 IDENTIFY CLIENT'S OBJECTIVES 
-    Basic survey and customer's interaction:
+
+# 1.1 IDENTIFY CLIENT'S OBJECTIVES 
+## Basic survey and customer's interaction:
 
 # Requirement table from survey:
 
