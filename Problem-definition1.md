@@ -13,7 +13,7 @@
 |4.|What is the age group of employees using it? |25 to 50 years. |**objectives** |
 |5.|What can be the maximum weight of the machine? |It must not exceed 3.5 kg. |**constraints** |                       
 |6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
-|7.|How many employees can use it at a time?    |One to many. |**constraints** | 
+|7.|How many employees can use it at a time?    |One employee at a time. |**constraints** | 
 |8.|What are the safety concerns to be followed? |It must be harmless  |**constraints** | 
 |9.|Must it involve the continuous interaction  of the user?|Not necessarily.     |**functions** |                                                                            
 |10.|Should it be mobile? |Yes.| **functions** |                                                                                                            
