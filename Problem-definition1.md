@@ -38,12 +38,12 @@
 
 # Pairwise comparison table:
 
-|**OBJECTIVE** |**ENTERTAINER**|**USER-FRIENDLY** |**MOBILITY**|**PORTABLE**|**SCORE**|
+|**OBJECTIVE** |**ENTERTAINER**|**PORTABLE**|**USER-FRIENDLY** |**MOBILITY**|**SCORE**|
 |--------------|---------------|------------------|------------|------------|---------|
-|**ENTERTAINER**| **** | 0 | 1 | 1 | 2 |
-|**PORTABLE**| 0 | 1 | 1 | **** | 2 |
-|**USER-FRIENDLY**| 1 | **** | 0 | 0 | 1 |
-|**MOBILITY**| 0| 1 | **** | 0 | 1 | 
+|**ENTERTAINER**| **** | 1 | 0 | 1 | 2 |
+|**PORTABLE**| 0 |  **** | 1 | 1 |  2 |
+|**USER-FRIENDLY**| 1 | 0 | **** | 0 | 1 |
+|**MOBILITY**| 0|  0 |1 | **** | 1 | 
  
 
 
