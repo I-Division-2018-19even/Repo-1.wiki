@@ -11,7 +11,7 @@
 |2.|Which type of industry is it going to be installed in? |Software.| **objectives** |                                                                                                            
 |3.|Must it respond to human stimulus or  interaction? |Yes. |  **objectives** |            
 |4.|What is the age group of employees using it? |25 to 50 years. |**objectives** |
-|5.|What can be the maximum weight of the machine? |It must not exceed 5 kg. |**constraints** |                       
+|5.|What can be the maximum weight of the machine? |It must not exceed 3.5 kg. |**constraints** |                       
 |6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
 |7.|How many employees can use it at a time?    |One to many. |**constraints** | 
 |8.|What are the safety concerns to be followed? |It must be harmless  |**constraints** | 
@@ -32,18 +32,18 @@
 |SR.NO.| OBJECTIVE AND FROM THE LIT SURVEY | REQUIREMENTS|
 |------|-----------------------------------|-------------|
 |1.| Based on the cost of the competing machines in the market|Cost of the machine should be between 3000 to 4000 |
-|2.| Based on the size of the available machines in the market| About 1 feet |
-|3.| Based on the expected functioning time of the available machines in the market |2 to 3 hours |
+|2.| Based on the size of the available machines in the market| About 1 foot |
+|3.| Based on the expected functioning time of the available machines in the market |1 to 2 hours |
 |4.| Based on the balancing weight of the available machines in the market | 8 to 10 grams |
 
 # Pairwise comparison table:
 
-|**OBJECTIVE** |**ENTERTAINER**|**USER-FRIENDLY** |**MOBILITY**|**SCORE**|
-|--------------|---------------|------------------|------------|---------|
-|ENTERTAINER | **** | 1 | 1 | 2 |
-|USER-FRIENDLY| 0 | **** | 1 | 1 |
-|MOBILITY | 1 | 0 | **** | 1 |
-
+|**OBJECTIVE** |**ENTERTAINER**|**USER-FRIENDLY** |**MOBILITY**|**PORTABLE**|**SCORE**|
+|--------------|---------------|------------------|------------|------------|---------|
+|**ENTERTAINER**| **** | 0 | 1 | 1 | 2 |
+|**USER-FRIENDLY**| 1 | **** | 0 | 0 | 1 |
+|**MOBILITY**| 0| 1 | **** | 0 | 1 | 
+|**PORTABLE**| 0 | 0 | 1 | **** | 1 | 
 
 
 ## LIST OF OBJECTIVES
