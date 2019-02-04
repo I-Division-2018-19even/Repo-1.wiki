@@ -1,4 +1,1 @@
-## Information regarding Their statement
-A|B
--|-
-q|p
+## WELCOME TO TEAM ONE REPOSITORY 
