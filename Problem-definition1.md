@@ -11,10 +11,10 @@
 |2.|Which type of industry is it going to be installed in? |Software.| **objectives** |                                                                                                            
 |3.|Must it respond to human stimulus or  interaction? |Yes. |  **objectives** |            
 |4.|What is the age group of employees using it? |25 to 50 years. |**objectives** |
-|5.|What can be the maximum weight of the machine? |It must not exceed 3.5 kg. |**constraints** |                       
-|6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
-|7.|How many employees can use it at a time?    |One employee at a time. |**constraints** | 
-|8.|What are the safety concerns to be followed? |It must be harmless  |**constraints** | 
+|5.|What are the safety concerns to be followed? |It must be harmless  |**objectives** |
+|6.|What can be the maximum weight of the machine? |It must not exceed 3.5 kg. |**constraints** |                       
+|7.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
+|8.|How many employees can use it at a time?    |One employee at a time. |**constraints** |  
 |9.|Must it involve the continuous interaction  of the user?|Not necessarily.     |**functions** |                                                                            
 |10.|Should it be mobile? |Yes.| **functions** |                                                                                                            
 |11.|What must be the duration of entertainment?|According to the time allotted by the company.|**functions** |
