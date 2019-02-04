@@ -43,7 +43,7 @@
 |**ENTERTAINER**| **** | 0 | 1 | 1 | 2 |
 |**USER-FRIENDLY**| 1 | **** | 0 | 0 | 1 |
 |**MOBILITY**| 0| 1 | **** | 0 | 1 | 
-|**PORTABLE**| 0 | 1 | 1 | **** | 1 | 
+|**PORTABLE**| 0 | 1 | 1 | **** | 2 | 
 
 
 ## LIST OF OBJECTIVES
