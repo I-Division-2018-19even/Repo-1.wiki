@@ -12,7 +12,7 @@
 |3.|Must it respond to human stimulus or  interaction? |Yes. |              
 |4.|What is the age group of employees using it? |25 to 50 years. ||
 |5.|What can be the maximum weight of the machine? |It must not exceed 5 kg. |**Establish constraints** |                       
-|6.|What can be the maximum cost of the machine? |It must not exceed Rs 5000.  || 
+|6.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  || 
 |7.|How many employees can use it at a time?    |One to many.         ||
 |8.|What are the safety concerns to be followed? |It must be harmless  ||
 |9.|Must it involve the continuous interaction  of the user?|Not necessarily.     |**Establish functions** |                                                                            
@@ -36,8 +36,8 @@
 
 # PROBLEM DEFINITION VERSION 1.1
 
-"Design a portable and stress relieving useless machine.It should be fitted to It industry.Must enable sensors to 
-to support human interaction"
+"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors  
+to support human interaction."
 
 ## LIST OF CONSTRAINTS
 
@@ -49,9 +49,8 @@ to support human interaction"
 
 # PROBLEM DEFINITION VERSION 1.2
 
-"Design a portable and stress relieving useless machine.It should be fitted to It industry.Must enable sensors to 
-to support human interaction.It should not exceed weight of 5kg. It should not cost more than 4000 rupees.It's duration of 
-working and interaction must be under human control. "
+"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors  
+to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. "
 
 ## LIST OF FUNCTIONS
 
@@ -63,7 +62,6 @@ working and interaction must be under human control. "
 
 # PROBLEM DEFINITION VERSION 1.3
 
-"Design a portable and stress relieving useless machine.It should be fitted to It industry.Must enable sensors to 
-to support human interaction.It should not exceed weight of 5kg. It should not cost more than 4000 rupees.It's duration of 
-working and interaction must be under human control.It should be movable on human control and respond to human stimulus.
-It should include functions which support human entertainment and stress relieving. "
+"Design a portable and stress relieving useless machine. It should be installed in IT industry. Must enable sensors to 
+to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. It should be movable on human control and respond to human stimulus.
+It should include functions which enable human entertainment and aid in stress relieving. "
