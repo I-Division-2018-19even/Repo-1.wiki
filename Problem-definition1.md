@@ -82,7 +82,7 @@
 
 3.It should include functions which support human entertainment and stress relieving.
 
-4. It must be operable  in IT industries.
+4.It must be operable  in IT industries.
 
 # PROBLEM DEFINITION VERSION 1.3
 
