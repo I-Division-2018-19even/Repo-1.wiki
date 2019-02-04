@@ -41,20 +41,21 @@
 |**OBJECTIVE** |**ENTERTAINER**|**USER-FRIENDLY** |**MOBILITY**|**PORTABLE**|**SCORE**|
 |--------------|---------------|------------------|------------|------------|---------|
 |**ENTERTAINER**| **** | 0 | 1 | 1 | 2 |
+|**PORTABLE**| 0 | 1 | 1 | **** | 2 |
 |**USER-FRIENDLY**| 1 | **** | 0 | 0 | 1 |
 |**MOBILITY**| 0| 1 | **** | 0 | 1 | 
-|**PORTABLE**| 0 | 1 | 1 | **** | 2 | 
+ 
 
 
 ## LIST OF OBJECTIVES
 
-1.Stress relieving
+1.Entertainer
 
 2.Portable
 
-3.Type of industry
+3.User Friendly
 
-4.Human Interaction
+4.Mobility
 
 # PROBLEM DEFINITION VERSION 1.1
 
