@@ -1,7 +1,7 @@
 # CASE STUDY 
 **1. NEED STATEMENT** : _Useless Machine_
 
-**2. DESIGNERS** : _Dattatreya , Chetan , Ekata , Disha_
+**2. DESIGNERS** : _Dattatreya(961) , Chetan(954) , Ekata(934) , Disha(965)_
 
 **3. CLIENT** : _Prof.Madhu Asundi_
 
