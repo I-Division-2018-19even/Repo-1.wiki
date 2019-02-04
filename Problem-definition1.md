@@ -86,6 +86,5 @@
 
 # PROBLEM DEFINITION VERSION 1.3
 
-"Design a portable and stress relieving useless machine. It should be installed in IT industry. Must enable sensors to 
-to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. It should be movable on human control and respond to human stimulus.
+"Design a portable and stress relieving useless machine. It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. It should be movable on human control and respond to human stimulus.
 It should include functions which enable human entertainment and aid in stress relieving. "
