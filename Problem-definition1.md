@@ -27,17 +27,21 @@
     Basic survey and customer's interaction:
 
 # Requirement table from survey:
-SR.NO.	OBJECTIVE AND FROM THE LIT SURVEY	REQUIREMENTS
-1	Based on the cost of the competing machines in the market	Cost of the machine should be between 3000 to 4000
-2	Based on the size of the available machines in the market	About 1 feet
-3	Based on the expected functioning time of the available machines in the market	2 to 3 hours
-4	Based on the balancing weight of the available machines in the market	8 to 10 grams
+
+|SR.NO.| OBJECTIVE AND FROM THE LIT SURVEY | REQUIREMENTS|
+|------|-----------------------------------|-------------|
+|1.| Based on the cost of the competing machines in the market|Cost of the machine should be between 3000 to 4000 |
+|2.| Based on the size of the available machines in the market| About 1 feet |
+|3.| Based on the expected functioning time of the available machines in the market |2 to 3 hours |
+|4.| Based on the balancing weight of the available machines in the market | 8 to 10 grams |
 
 # Pairwise comparison table:
-OBJECTIVE	ENTERTAINER	USER-FRIENDLY	MOBILITY	SCORE
-ENTERTAINER	****	1	1	2
-USER-FRIENDLY	0	****	1	1
-MOBILITY	1	0	****	1
+
+|**OBJECTIVE** |**ENTERTAINER**|**USER-FRIENDLY** |**MOBILITY**|**SCORE**|
+|--------------|---------------|------------------|------------|---------|
+|ENTERTAINER | **** | 1 | 1 | 2 |
+|USER-FRIENDLY| 0 | **** | 1 | 1 |
+|MOBILITY | 1 | 0 | **** | 1 |
 
 
 
