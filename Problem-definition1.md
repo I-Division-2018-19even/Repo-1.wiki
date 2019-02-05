@@ -64,29 +64,26 @@
 
 1.Maximum weight
 
-2.Cost
+2.Cost - must not exceed Rs.4000
 
-3.Duration of working
+3.Duration of working - must be atleast 3 hours
 
-4.Storage capacity
+4.Storage capacity - must load atleast 30 grams.
  
 # PROBLEM DEFINITION VERSION 1.2
 
-"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. "
+"Design a portable and stress relieving useless machine.It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working must be atleast 3 hours and interaction must be under human control and must load minimum 30 grams of weight."
 
 ## LIST OF FUNCTIONS
 
-1.It should include functions which support human entertainment and stress relieving.
+1.It should follow the user and any specified object.
 
 2.It should load material .
 
 3.It should be mobile and do some actions.
 
-4.It must be Bluetooth controlled.
-
-5.It must follow specified object. 
+4.It must be Bluetooth controlled. 
 
 # PROBLEM DEFINITION VERSION 1.3
 
-"Design a portable and stress relieving useless machine. It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees. It's duration of working and interaction must be under human control. It should be movable on human control and respond to human stimulus.
-It should include functions which enable human entertainment and aid in stress relieving. "
+"Design a portable and stress relieving useless machine. It should be installed in IT industry. Must enable sensors to support human interaction.It should not exceed weight of 5 kg. It should not cost more than 4000 rupees.It's duration of working must be atleast 3 hours and interaction must be under human control and must load minimum 30 grams of weight. It should follow the user and any specified object. It should be mobile and do some actions and must be Bluetooth controlled." 
