@@ -7,7 +7,7 @@
 
 |Sl.No:|Questions such as: |Answers: |This question helps the designer to Establish |                                                                             
 |------|-------------------|---------|----------------------------------------------|
-|1.|What are your interests in the arena of entertainment? |Music, gaming. |**objectives** |                   
+|1.|What is the main output expected? |It should aid in stress relieving. |**objectives** |                   
 |2.|Which type of industry is it going to be installed in? |Software.| **objectives** |                                                                                                            
 |3.|Must it respond to human stimulus or  interaction? |Yes. |  **objectives** |            
 |4.|What is the age group of employees using it? |22 to 50 years. |**objectives** |
@@ -18,9 +18,8 @@
 |9.|Must it involve the continuous interaction  of the user?| yes.|**functions** |                                                                            
 |10.|Should it be mobile? |Yes.| **functions** |                                                                                                            
 |11.|What must be the duration of entertainment?| minimum 3 hours.|**functions** |
-|12.|What type of stimulus must it respond to? |Touch.| **functions** |
-|13.|What other features are expected? |It should aid in stress relieving and user friendly.|**functions** | 
-|14.|Is any learning expected? |No. |**functions** |
+|12.|What other features are expected? |It must follow the user and any specified object and load materials.| |**functions** | 
+|13.|Is any learning expected? |No. |**functions** |
 
 
 # 1.1 IDENTIFY CLIENT'S OBJECTIVES 
