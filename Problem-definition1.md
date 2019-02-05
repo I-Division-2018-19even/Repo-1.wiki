@@ -18,7 +18,7 @@
 |9.|Must it involve the continuous interaction  of the user?| yes.|**functions** |                                                                            
 |10.|Should it be mobile? |Yes.| **functions** |                                                                                                            
 |11.|What must be the duration of entertainment?| minimum 3 hours.|**functions** |
-|12.|What other features are expected? |It must follow the user and any specified object and load materials.||**functions** | 
+|12.|What other features are expected? |It must follow the user and any specified object|**functions** | 
 |13.|Is any learning expected? |No. |**functions** |
 
 
