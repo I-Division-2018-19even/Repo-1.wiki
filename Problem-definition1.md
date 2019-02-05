@@ -10,18 +10,17 @@
 |1.|What are your interests in the arena of entertainment? |Music, gaming. |**objectives** |                   
 |2.|Which type of industry is it going to be installed in? |Software.| **objectives** |                                                                                                            
 |3.|Must it respond to human stimulus or  interaction? |Yes. |  **objectives** |            
-|4.|What is the age group of employees using it? |25 to 50 years. |**objectives** |
+|4.|What is the age group of employees using it? |22 to 50 years. |**objectives** |
 |5.|What are the safety concerns to be followed? |It must be harmless  |**objectives** |
 |6.|What can be the maximum weight of the machine? |It must not exceed 3.5 kg. |**constraints** |                       
 |7.|What can be the maximum cost of the machine? |It must not exceed Rs 4000.  |**constraints** |  
 |8.|How many employees can use it at a time?    |One employee at a time. |**constraints** |  
-|9.|Must it involve the continuous interaction  of the user?|Not necessarily.     |**functions** |                                                                            
+|9.|Must it involve the continuous interaction  of the user?| yes.|**functions** |                                                                            
 |10.|Should it be mobile? |Yes.| **functions** |                                                                                                            
-|11.|What must be the duration of entertainment?|According to the time allotted by the company.|**functions** |
+|11.|What must be the duration of entertainment?| minimum 3 hours.|**functions** |
 |12.|What type of stimulus must it respond to? |Touch.| **functions** |
 |13.|What other features are expected? |It should aid in stress relieving and user friendly.|**functions** | 
 |14.|Is any learning expected? |No. |**functions** |
-|15.|Any color specification? |Bright colors.|**functions** |
 
 
 # 1.1 IDENTIFY CLIENT'S OBJECTIVES 
@@ -79,11 +78,13 @@
 
 1.It should include functions which support human entertainment and stress relieving.
 
-2.It should respond to human stimulus.
+2.It should load material .
 
 3.It should be mobile and do some actions.
 
-4.It must be operable  in IT industries.
+4.It must be Bluetooth controlled.
+
+5.It must follow specified object. 
 
 # PROBLEM DEFINITION VERSION 1.3
 
