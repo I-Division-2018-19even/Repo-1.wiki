@@ -20,10 +20,11 @@
 |User moves around| System follows |
 |User moves quickly | System stops | 
 
-# GLASS BOX REPRESENTATION:
-![screenshot 46](https://user-images.githubusercontent.com/46928249/52635163-2a1b3b80-2eef-11e9-9e4d-558ec08f4d55.png)
 # FUNCTIONAL TREE
 ![screenshot 49](https://user-images.githubusercontent.com/46928249/52635196-428b5600-2eef-11e9-87bb-8ead4985dba7.png)
+
+# GLASS BOX REPRESENTATION:
+![screenshot 46](https://user-images.githubusercontent.com/46928249/52635163-2a1b3b80-2eef-11e9-9e4d-558ec08f4d55.png)
 
 
 
