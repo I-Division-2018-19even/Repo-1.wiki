@@ -6,7 +6,7 @@
 * Storage
 * Mobility
 * Rotation
-# USER INTERACTION-SYSTEM BEHAVIOR TABLE: 
+## USER INTERACTION-SYSTEM BEHAVIOR TABLE: 
 
 |User Interaction |System Behavior|
 |-----------------|---------------|
