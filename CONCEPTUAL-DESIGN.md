@@ -1,4 +1,4 @@
-# BLACK BOX REPRESENTATION:
+![store1](https://user-images.githubusercontent.com/46929385/52651289-e84fbc80-2f11-11e9-9359-5c7dff1898b5.jpg)# BLACK BOX REPRESENTATION:
 ![screenshot 53](https://user-images.githubusercontent.com/46928249/52634928-7d40be80-2eee-11e9-8050-3aca03dc7d8a.png)
 
 # MAIN FUNCTIONS:
@@ -27,7 +27,4 @@
 ![screenshot 46](https://user-images.githubusercontent.com/46928249/52635163-2a1b3b80-2eef-11e9-9e4d-558ec08f4d55.png)
 
 # Morphological Chart:
- | Sl no:   | Functions:  | Mean 1: | Mean 2: | Mean 3: | Mean 4: |
- |----------|-------------|---------|---------|---------|---------|
- |1. | Storage|
 
