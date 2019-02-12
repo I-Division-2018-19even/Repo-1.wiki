@@ -1,4 +1,4 @@
-# BLACK BOX REPRESENTATION
+# BLACK BOX REPRESENTATION:
 ![screenshot 53](https://user-images.githubusercontent.com/46928249/52634928-7d40be80-2eee-11e9-8050-3aca03dc7d8a.png)
 
 # MAIN FUNCTIONS:
@@ -6,7 +6,7 @@
 * Storage
 * Mobility
 * Rotation
-# USER INTERACTION-SYSTEM BEHAVIOR TABLE 
+# USER INTERACTION-SYSTEM BEHAVIOR TABLE: 
 
 |User Interaction |System Behavior|
 |-----------------|---------------|
@@ -20,7 +20,7 @@
 |User moves around| System follows |
 |User moves quickly | System stops | 
 
-# GLASS BOX REPRESENTATION
+# GLASS BOX REPRESENTATION:
 ![screenshot 46](https://user-images.githubusercontent.com/46928249/52635163-2a1b3b80-2eef-11e9-9e4d-558ec08f4d55.png)
 # FUNCTIONAL TREE
 ![screenshot 49](https://user-images.githubusercontent.com/46928249/52635196-428b5600-2eef-11e9-87bb-8ead4985dba7.png)
