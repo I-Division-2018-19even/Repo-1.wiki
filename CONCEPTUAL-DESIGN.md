@@ -26,6 +26,8 @@
 # GLASS BOX REPRESENTATION:
 ![screenshot 46](https://user-images.githubusercontent.com/46928249/52635163-2a1b3b80-2eef-11e9-9e4d-558ec08f4d55.png)
 
-
-
+# Morphological Chart:
+ | Sl no:   | Functions:  | Mean 1: | Mean 2: | Mean 3: | Mean 4: |
+ |----------|-------------|---------|---------|---------|---------|
+ |1. | Storage|
 
