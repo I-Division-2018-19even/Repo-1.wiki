@@ -11,12 +11,12 @@
 ### 1)Storage :
 |User   | System |
 |-------|--------|
-|Switch is turned on| (1)System gets activated|
-|Loads the paper balls|(2)Senses the paper balls |
-|                      |(3)Lifts the paper balls  |
-|                      |(4)Opens the mouth        |
-|                      |(5)Puts inside the body   |
-|                      |(6)Stores inside it       | 
+|Switch is turned on| (1) System gets activated|
+|Loads the paper balls|(2) Senses the paper balls |
+|                      |(3) Lifts the paper balls  |
+|                      |(4) Opens the mouth        |
+|                      |(5) Puts inside the body   |
+|                      |(6) Stores inside it       | 
 
 ### 2)Mobility : 
 |User  |System   |
