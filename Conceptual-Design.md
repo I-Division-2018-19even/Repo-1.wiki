@@ -12,17 +12,22 @@
 |User   | System |
 |-------|--------|
 |Switch is turned on| (1) System gets activated|
+|                   |                          |
 |Loads the paper balls|(1) Senses the paper balls |
 |                      |(2) Lifts the paper balls  |
 |                      |(3) Opens the mouth        |
 |                      |(4) Puts inside the body   |
 |                      |(5) Stores inside it       | 
 
-### 2)Mobility : 
-|User  |System   |
-|------|---------|
+### 2) Rotation: 
+|User   | System |
+|-------|--------|
 |Gives command to rotate |(1) Accepts the command |
 |                        |(2) System rotates      |
+
+### 3)Mobility : 
+|User  |System   |
+|------|---------|
 |Gives command to follow user | (1) Accepts the command |
 |User moves around | (1) System calculates distance and follows |
 |                  |(2) System stops | 
