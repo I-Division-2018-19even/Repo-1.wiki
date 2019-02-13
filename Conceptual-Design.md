@@ -12,20 +12,20 @@
 |User   | System |
 |-------|--------|
 |Switch is turned on| (1) System gets activated|
-|Loads the paper balls|(2) Senses the paper balls |
-|                      |(3) Lifts the paper balls  |
-|                      |(4) Opens the mouth        |
-|                      |(5) Puts inside the body   |
-|                      |(6) Stores inside it       | 
+|Loads the paper balls|(1) Senses the paper balls |
+|                      |(2) Lifts the paper balls  |
+|                      |(3) Opens the mouth        |
+|                      |(4) Puts inside the body   |
+|                      |(5) Stores inside it       | 
 
 ### 2)Mobility : 
 |User  |System   |
 |------|---------|
 |Gives command to rotate |(1) Accepts the command |
 |                        |(2) System rotates      |
-|Gives command to follow user | (3) Accepts the command |
-|User moves around | (4) System calculates distance and follows |
-|                  |(5) System stops | 
+|Gives command to follow user | (1) Accepts the command |
+|User moves around | (1) System calculates distance and follows |
+|                  |(2) System stops | 
 
 ## FUNCTIONAL TREE
 ![screenshot 64](https://user-images.githubusercontent.com/46928249/52688715-8dec4580-2f7d-11e9-8a8f-d3625dd5a762.png)
