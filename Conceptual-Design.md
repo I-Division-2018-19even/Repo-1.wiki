@@ -24,7 +24,8 @@
 ![screenshot 49](https://user-images.githubusercontent.com/46928249/52635196-428b5600-2eef-11e9-87bb-8ead4985dba7.png)
 
 ## GLASS BOX REPRESENTATION:
-![screenshot 46](https://user-images.githubusercontent.com/46928249/52635163-2a1b3b80-2eef-11e9-9e4d-558ec08f4d55.png)
+![screenshot 59](https://user-images.githubusercontent.com/46928249/52687683-0ac8f080-2f79-11e9-9f0b-c178e07e4eb0.png)
+
 
 ## Morphological Chart:
 ![screenshot 57](https://user-images.githubusercontent.com/46928249/52658571-6a93ad00-2f21-11e9-9851-203bce119073.png)
