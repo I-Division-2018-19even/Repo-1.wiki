@@ -28,7 +28,7 @@
 |                  |(5) System stops | 
 
 ## FUNCTIONAL TREE
-![screenshot 49](https://user-images.githubusercontent.com/46928249/52635196-428b5600-2eef-11e9-87bb-8ead4985dba7.png)
+![screenshot 64](https://user-images.githubusercontent.com/46928249/52688715-8dec4580-2f7d-11e9-8a8f-d3625dd5a762.png)
 
 ## GLASS BOX REPRESENTATION:
 ![screenshot 59](https://user-images.githubusercontent.com/46928249/52687683-0ac8f080-2f79-11e9-9f0b-c178e07e4eb0.png)
