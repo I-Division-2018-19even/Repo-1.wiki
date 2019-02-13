@@ -8,17 +8,24 @@
 * Rotation
 ## USER INTERACTION-SYSTEM BEHAVIOR TABLE: 
 
-|User Interaction |System Behavior|
-|-----------------|---------------|
-|Switch is turned on.|System gets activated|
-|Loads the paper balls.|Senses the paper balls |
-|                      |Lifts the paper balls  |
-|                      |Stores inside it       |
-|                      |If the storage is full,system rotates|
-|User gives command to rotate|System rotates   |
-|User gives command to follow|                 |
-|User moves around| System follows |
-|User moves quickly | System stops | 
+### 1)Storage :
+|User   | System |
+|-------|--------|
+|Switch is turned on| (1)System gets activated|
+|Loads the paper balls|(2)Senses the paper balls |
+|                      |(3)Lifts the paper balls  |
+|                      |(4)Opens the mouth        |
+|                      |(5)Puts inside the body   |
+|                      |(6)Stores inside it       | 
+
+### 2)Mobility : 
+|User  |System   |
+|------|---------|
+|Gives command to rotate |(1) Accepts the command |
+|                        |(2) System rotates      |
+|Gives command to follow user | (3) Accepts the command |
+|User moves around | (4) System calculates distance and follows |
+|                  |(5) System stops | 
 
 ## FUNCTIONAL TREE
 ![screenshot 49](https://user-images.githubusercontent.com/46928249/52635196-428b5600-2eef-11e9-87bb-8ead4985dba7.png)
