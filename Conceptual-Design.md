@@ -55,3 +55,18 @@
 ![new doc 2019-02-12 20 52 10_1](https://user-images.githubusercontent.com/46928249/52682212-ac921280-2f64-11e9-8c55-008d3d395506.jpg)
 
 
+
+# PUGH CHART : 
+## Weights assigned to prioritized objectives:
+| OBJECTIVES  | WEIGHTAGE  | DESIGN 1  | DESIGN 2  | DESIGN 3  | DESIGN 4  |
+|-------------|------------|-----------|-----------|-----------|-----------|
+|Entertainer|    7   |datum |    ++   | 0      |  +          | 
+|Portable |  5     | datum    |  ++      | -         |  +         |         
+|User-friendly |  8  |datum  |   +     |    +    |    0      |           
+|Mobility  |  6  | datum   | ++      |    +     |    0       |           
+|          |      |       |        |          |          | 
+| + score  |      |       |    44     |   14    |   12       |        
+| - score  |       |     |     0  |     -5    |       0    |    
+|total |     |        |   44   |   9   |   12    |           
+       
+
