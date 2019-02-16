@@ -1,3 +1,7 @@
+# CLUSTERING OF SUB SYSTEMS : 
+![screenshot 73](https://user-images.githubusercontent.com/46928249/52898459-50e5b480-3204-11e9-98a6-6b99dbd45b8b.png)
+
+
 # SUBSYSTEMS LIST :
 
 ### 1) Controlling unit
