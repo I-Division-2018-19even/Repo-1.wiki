@@ -5,8 +5,8 @@
 # SUBSYSTEMS LIST :
 
 ### 1) Controlling unit
-### 2)Locomotary unit
-### 3)Receiving and Detecting unit
+### 2)Receiving and Detecting unit
+### 3) Locomotary unit
 ### 4)Storage unit 
 
 # INTERACTIONS BETWEEN THE SUBSYSTEMS : 
@@ -14,7 +14,7 @@
 ### 1) CONTROLLING UNIT     
 (Subsystem 1)
       
-|           |LOCOMOTARY UNIT |RECEIVING AND DETECTING UNIT|STORAGE UNIT   |
+|           |RECEIVING AND DETECTING UNIT|LOCOMOTARY UNIT |STORAGE UNIT   |
 |-----------|----------------|----------------------------|---------------|
 |Energy Interaction |  1  |  1  |  1  |
 |Data Interaction   | 0  |  0  |  0  |
@@ -22,20 +22,20 @@
 |Spatial Interaction  |  0  |  0  |  0  | 
 
 
-### 2) LOCOMOTARY UNIT 
+### 2) RECEIVING AND DETECTING UNIT
 (Subsystem 2)
 
-|            |CONTROLLING UNIT |RECEIVING AND DETECTING UNIT | STORAGE UNIT  |
+|            |CONTROLLING UNIT |LOCOMOTARY UNIT | STORAGE UNIT  |
 |------------|----------------|-----------------------------|---------------|
 |Energy Interaction |  1  |  0  |  0  |
 |Data Interaction   |  0  |  1  |  1  |
 |Material Interaction|  0  |  0  |  0  |
 |Spatial Interaction |  0  |  1  |  1  |
 
-### 3) RECEIVING AND DETECTING UNIT
+### 3) LOCOMOTARY UNIT
 (Subsystem 3)
 
-|                |CONTROLLING UNIT|LOCOMOTARY UNIT|STORAGE UNIT |
+|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT|STORAGE UNIT |
 |----------------|----------------|---------------|-------------|
 |Energy Interaction  |  1  |  0  |  0  |
 |Data Interaction  |  0  |  1  |  1  |
@@ -46,7 +46,7 @@
 ### 4)STORAGE UNIT
 (Subsystem 4)
 
-|                |CONTROLLING UNIT|LOCOMOTARY UNIT|RECEIVING AND DETECTING UNIT|
+|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT| LOCOMOTARY UNIT|
 |----------------|----------------|---------------|----------------------------|
 |Energy Interaction|  1  |  0  |  0  |
 |Data Interaction|  0  |  1  |  1  |
