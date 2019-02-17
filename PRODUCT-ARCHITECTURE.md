@@ -25,7 +25,7 @@
 ### 2) RECEIVING AND DETECTING UNIT
 (Subsystem 2)
 
-|            |CONTROLLING UNIT |LOCOMOTARY UNIT | STORAGE UNIT  |
+|            |CONTROLLING UNIT | STORAGE UNIT  | LOCOMOTARY UNIT |
 |------------|----------------|-----------------------------|---------------|
 |Energy Interaction |  1  |  0  |  0  |
 |Data Interaction   |  0  |  1  |  1  |
