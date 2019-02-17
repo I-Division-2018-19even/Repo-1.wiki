@@ -32,10 +32,10 @@
 |Material Interaction|  0  |  0  |  0  |
 |Spatial Interaction |  0  |  1  |  1  |
 
-### 3) LOCOMOTARY UNIT
+### 3) STORAGE UNIT 
 (Subsystem 3)
 
-|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT|STORAGE UNIT |
+|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT| LOCOMOTARY UNIT|
 |----------------|----------------|---------------|-------------|
 |Energy Interaction  |  1  |  0  |  0  |
 |Data Interaction  |  0  |  1  |  1  |
@@ -43,10 +43,10 @@
 |Spatial Interaction  |  0  |  1  |  0  |
 
 
-### 4)STORAGE UNIT
+### 4)LOCOMOTARY UNIT
 (Subsystem 4)
 
-|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT| LOCOMOTARY UNIT|
+|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT| STORAGE UNIT |
 |----------------|----------------|---------------|----------------------------|
 |Energy Interaction|  1  |  0  |  0  |
 |Data Interaction|  0  |  1  |  1  |
