@@ -123,7 +123,7 @@
 
 # SUBSYSTEMS LIST :
 
-### 1) Controlling unit
+### 1) Power supply unit
 ### 2) Receiving and Detecting unit
 ### 3) Storage unit 
 ### 4) Locomotary unit
