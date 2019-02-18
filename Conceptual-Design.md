@@ -56,9 +56,9 @@
 | - score  |       |     |     0  |     -5    |       0    |    
 |total |     |        |   44   |   9   |   12    |           
        
-##Justification:
+## Justification:
 
-###Entertainer:
+### Entertainer:
 
 |Design no: | Score: | Justification: |
 |-----------|--------|----------------|
@@ -66,7 +66,7 @@
 |3 | 0  | The pick and place mechanism and the shutter mechanism of opening of mouth make up as much of entertainment as datum.|
 |4 | + | The hexa walking mechanism of the bot is quite attractive.|
 
-###Portable:
+### Portable:
 
 |Design no: | Score: | Justification: |
 |-----------|--------|----------------|
@@ -74,7 +74,7 @@
 |3 | - | The shutter mechanism makes it difficult to move the bot because of the sensitive components on the top.|
 |4 | + | Easy to move due to symmetrical body design.|
 
-###User friendly:
+### User friendly:
 
 |Design no: | Score: | Justification: |
 |-----------|--------|----------------|
@@ -82,7 +82,7 @@
 |3 | + | Even this design involves the keypad hence more user friendly.|
 |4 | 0 | This design has only one switch similar to design 1, hence limiting the number of functionalities to 1.|
 
-###Mobility:
+### Mobility:
 
 |Design no: | Score: | Justification: |
 |-----------|--------|----------------|
