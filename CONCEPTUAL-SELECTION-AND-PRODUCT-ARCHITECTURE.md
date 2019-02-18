@@ -7,6 +7,7 @@
 
 4.Mobility
 
+# WEIGHTAGE:
 
 |Objectives | Weightage|
 |-----------|----------|
@@ -14,6 +15,8 @@
 |Portable| 5|
 |User friendly|8|
 |Mobility|6|
+
+# CONCEPT DESIGN:
 
 ## DESIGN 1
 ![l](https://user-images.githubusercontent.com/46920842/52916438-845c3800-3305-11e9-9c9a-630e1c33ef2d.jpeg)
