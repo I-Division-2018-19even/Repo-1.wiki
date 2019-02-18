@@ -128,6 +128,19 @@
 ### 3) Storage unit 
 ### 4) Locomotary unit
 
+# FUNCTIONAL TREE V/S COMPONENT HIERARCHY
+
+| Functions | Components |
+|-----------|------------|
+| User input signal | Keypad |
+| Detection of Objects | IR sensors |
+| Detection of User | Ultrasonic sensor|
+|Lifting the object| Loader bucket using linkage and servo motors |
+|Opening the mouth | Using linkage and hinge mechanism through servo |
+|Storage | Cylinder |
+|Movement | Two general wheels + 2 castor wheels |
+|Rotation | Two general wheels + 2 castor wheels |
+
 # INTERACTIONS BETWEEN THE SUBSYSTEMS : 
 
 ### 1) CONTROLLING UNIT     
