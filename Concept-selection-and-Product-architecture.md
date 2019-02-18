@@ -129,16 +129,8 @@
 
 # FUNCTIONAL TREE V/S COMPONENT HIERARCHY
 
-| Functions | Components |
-|-----------|------------|
-| User input signal | Keypad |
-| Detection of Objects | IR sensors |
-| Detection of User | Ultrasonic sensor|
-|Lifting the object| Loader bucket using linkage and servo motors |
-|Opening the mouth | Using linkage and hinge mechanism through servo |
-|Storage | Cylinder |
-|Movement | Two general wheels + 2 castor wheels |
-|Rotation | Two general wheels + 2 castor wheels |
+![screenshot 80](https://user-images.githubusercontent.com/46928249/52948189-d00ef000-339e-11e9-94fa-44458d15577e.png)
+
 
 # INTERACTIONS BETWEEN THE SUBSYSTEMS : 
 
