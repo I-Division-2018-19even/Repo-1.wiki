@@ -143,7 +143,7 @@
 
 # INTERACTIONS BETWEEN THE SUBSYSTEMS : 
 
-### 1) CONTROLLING UNIT     
+### 1) POWER SUPPLY UNIT     
 (Subsystem 1)
       
 |           |RECEIVING AND DETECTING UNIT|LOCOMOTARY UNIT |STORAGE UNIT   |
@@ -166,7 +166,7 @@ POWER SUPPLY  UNIT TO LOCOMOTORY UNIT (ENERGY) : power supply unit supplies ener
 ### 2) RECEIVING AND DETECTING UNIT
 (Subsystem 2)
 
-|            |CONTROLLING UNIT | STORAGE UNIT  | LOCOMOTARY UNIT |
+|            |POWER SUPPLY UNIT | STORAGE UNIT  | LOCOMOTARY UNIT |
 |------------|----------------|-----------------------------|---------------|
 |Energy Interaction |  1  |  0  |  0  |
 |Data Interaction   |  0  |  1  |  1  |
@@ -189,7 +189,7 @@ RECEIVING AND DETECTING UNIT to LOCOMOTORY UNIT( SPATIAL ) :  A part of the rece
 ### 3) STORAGE UNIT 
 (Subsystem 3)
 
-|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT| LOCOMOTARY UNIT|
+|                |POWER SUPPLY UNIT|RECEIVING AND DETECTING UNIT| LOCOMOTARY UNIT|
 |----------------|----------------|---------------|-------------|
 |Energy Interaction  |  1  |  0  |  0  |
 |Data Interaction  |  0  |  1  |  1  |
@@ -210,7 +210,7 @@ STORAGE UNIT to LOCOMOTORY UNIT ( DATA  ) : There is flow of data from storage u
 ### 4)LOCOMOTARY UNIT
 (Subsystem 4)
 
-|                |CONTROLLING UNIT|RECEIVING AND DETECTING UNIT| STORAGE UNIT |
+|                |POWER SUPPLY UNIT|RECEIVING AND DETECTING UNIT| STORAGE UNIT |
 |----------------|----------------|---------------|----------------------------|
 |Energy Interaction|  1  |  0  |  0  |
 |Data Interaction|  0  |  1  |  1  |
