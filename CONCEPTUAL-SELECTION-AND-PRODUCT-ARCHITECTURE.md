@@ -29,7 +29,8 @@
 * The system gets activated by mechanical switch.
 
  ## DESIGN 2
-![a](https://user-images.githubusercontent.com/46920842/52916435-79090c80-3305-11e9-871f-8b44158f82c5.jpeg)
+![new doc 2019-02-17 10 16 14_5](https://user-images.githubusercontent.com/46929385/52933951-e454dd80-3309-11e9-8dd9-0abaa4e2ec68.jpg)
+
 
 * The movement is through four wheels.
 * Lifting is done by loader bucket using linkage mechanism.
@@ -105,6 +106,16 @@
 |3 | + | Three wheel system, hence more controllable than caterpillar wheels.|
 |4 | 0 | Hexa walking mechanism requires atleast more than 10 servo motors and is as mobile as caterpillar wheels.
 
+## SELECTED DESIGN : DESIGN 2
+![new doc 2019-02-17 10 16 14_5](https://user-images.githubusercontent.com/46929385/52933951-e454dd80-3309-11e9-8dd9-0abaa4e2ec68.jpg)
+
+
+* The movement is through four wheels.
+* Lifting is done by loader bucket using linkage mechanism.
+* Mouth opens with help of a linkage and hinge.
+* Container used for storing is cylinder.
+* IR and ultrasonic sensors are used for detection.
+* The system gets activated or gets command from keypad.
 
 # CLUSTERING OF SUB SYSTEMS : 
 ![screenshot 73](https://user-images.githubusercontent.com/46928249/52898459-50e5b480-3204-11e9-98a6-6b99dbd45b8b.png)
