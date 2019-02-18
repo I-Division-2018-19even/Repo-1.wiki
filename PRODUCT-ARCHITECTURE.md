@@ -1,3 +1,51 @@
+# PUGH CHART : 
+## Weights assigned to prioritized objectives:
+| OBJECTIVES  | WEIGHTAGE  | DESIGN 1  | DESIGN 2  | DESIGN 3  | DESIGN 4  |
+|-------------|------------|-----------|-----------|-----------|-----------|
+|Entertainer|    7   |datum |    ++   | 0      |  +          | 
+|Portable |  5     | datum    |  ++      | -         |  +         |         
+|User-friendly |  8  |datum  |   +     |    +    |    0      |           
+|Mobility  |  6  | datum   | ++      |    +     |    0       |           
+|          |      |       |        |          |          | 
+| + score  |      |       |    44     |   14    |   12       |        
+| - score  |       |     |     0  |     -5    |       0    |    
+|total |     |        |   44   |   9   |   12    |           
+       
+## Justification:
+
+### Entertainer:
+
+|Design no: | Score: | Justification: |
+|-----------|--------|----------------|
+|2 | ++ | The loader lifting mechanism and the rotation by castor wheels make it seem quite amusing.|
+|3 | 0  | The pick and place mechanism and the shutter mechanism of opening of mouth make up as much of entertainment as datum.|
+|4 | + | The hexa walking mechanism of the bot is quite attractive.|
+
+### Portable:
+
+|Design no: | Score: | Justification: |
+|-----------|--------|----------------|
+|2 | ++ | The body of the bot is compact making it easily portable.|
+|3 | - | The shutter mechanism makes it difficult to move the bot because of the sensitive components on the top.|
+|4 | + | Easy to move due to symmetrical body design.|
+
+### User friendly:
+
+|Design no: | Score: | Justification: |
+|-----------|--------|----------------|
+|2 | + | The main switch and keypad make it more user friendly when compared to other mechanical options.|
+|3 | + | Even this design involves the keypad hence more user friendly.|
+|4 | 0 | This design has only one switch similar to design 1, hence limiting the number of functionalities to 1.|
+
+### Mobility:
+
+|Design no: | Score: | Justification: |
+|-----------|--------|----------------|
+|2 | ++ | Easily available and controllable general wheels and castor wheels.|
+|3 | + | Three wheel system, hence more controllable than caterpillar wheels.|
+|4 | 0 | Hexa walking mechanism requires atleast more than 10 servo motors and is as mobile as caterpillar wheels.
+
+
 # CLUSTERING OF SUB SYSTEMS : 
 ![screenshot 73](https://user-images.githubusercontent.com/46928249/52898459-50e5b480-3204-11e9-98a6-6b99dbd45b8b.png)
 
