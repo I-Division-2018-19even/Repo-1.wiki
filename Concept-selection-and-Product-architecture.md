@@ -154,19 +154,11 @@
 
 ## JUSTIFICATION
 
-POWER SUPPLY UNIT to RECEIVING AND DETECTING UNIT (ENERGY) : There is flow of energy from power supply unit to the Receiving and detecting unit.
+POWER SUPPLY &  LOCOMOTORY UNIT to RECEIVING , DETECTING & STORAGE UNIT(ENERGY): There is flow of energy from power supply & locomotory unit to the Receiving , detecting & storage unit.
 
-POWER SUPPLY UNIT to STORAGE UNIT (ENERGY) : Power supply unit supplies energy to storage unit to perform storage functions.
+POWER SUPPLY &  LOCOMOTORY UNIT to RECEIVING , DETECTING & STORAGE UNIT(DATA): There is flow of data from power supply & locomotory unit to the Receiving , detecting & storage unit.
 
-POWER SUPPLY  UNIT TO LOCOMOTORY UNIT (ENERGY) : power supply unit supplies energy to locomotory unit to perform locomotory actions.
-
-LOCOMOTORY  UNIT to POWER SUPPLY UNIT ( ENERGY ) : Locomotory unit receives energy from the power supply unit to perform locomotory functions.
-
-LOCOMOTORY  UNIT to RECEIVING AND DETECTING UNIT ( DATA ) : locomotory unit receives data from the receiving & detecting unit.
-
-LOCOMOTORY  UNIT to RECEIVING AND DETECTING UNIT ( SPATIAL ) : a part of the receiving & detecting unit (sensor for detection to follow) is connected to the locomotory unit.
-
-LOCOMOTORY  UNIT to STORAGE UNIT ( DATA  ) : There is flow of data from storage unit to locomotory unit when the storage is full. 
+POWER SUPPLY &  LOCOMOTORY UNIT to RECEIVING , DETECTING & STORAGE UNIT(SPATIAL): receiving ,detecting & supply unit (sensor for detection to follow) is connected to the power supply & locomotory unit.
 
 
 
@@ -182,26 +174,11 @@ LOCOMOTORY  UNIT to STORAGE UNIT ( DATA  ) : There is flow of data from storage 
 
 ## JUSTIFICATION 
 
-RECEIVING AND DETECTING UNIT to POWER SUPPLY UNIT ( ENERGY ) : Receiving and detecting unit receives energy from the power supply unit to perform it’s functions.
+RECEIVING , DETECTING & STORAGE UNIT to POWER SUPPLY &  LOCOMOTORY UNIT (ENERGY): There is flow of energy from power supply & locomotory unit to the Receiving , detecting & storage unit.
 
-RECEIVING AND DETECTING UNIT to STORAGE UNIT ( DATA) : Receiving command from the user is nothing but data which flows from receiving and detecting unit to storage unit to perform storage functions. 
+RECEIVING , DETECTING & STORAGE UNIT to POWER SUPPLY &  LOCOMOTORY UNIT (DATA): There is flow of data from power supply & locomotory unit to the Receiving , detecting & storage unit.
 
-RECEIVING AND DETECTING UNIT to STORAGE UNIT ( SPATIAL ) : A part of receiving & detecting unit (sensor to detect the paper ball ) is connected to the storage unit.
-
-RECEIVING AND DETECTING UNIT to LOCOMOTORY UNIT( DATA) : There is flow of data from receiving & detecting unit to the locomotory unit. 
-
-RECEIVING AND DETECTING UNIT to LOCOMOTORY UNIT( SPATIAL ) :  A part of the receiving & detecting unit (sensor for detection to follow) is connected to the locomotory unit.
-
-STORAGE UNIT  to POWER SUPPLY UNIT ( ENERGY ) : Storage unit receives energy from the power supply unit to perform storage functions.
-
-STORAGE UNIT to RECEIVING AND DETECTING UNIT ( DATA  ) : Storage unit receives data from the receiving & detecting unit.
-
-STORAGE UNIT to RECEIVING AND DETECTING UNIT ( SPATIAL ) : A part of receiving & detecting unit (sensor to detect the paper ball ) is connected to the storage unit.
-
-STORAGE UNIT to LOCOMOTORY UNIT ( DATA  ) : There is flow of data from storage unit to locomotory unit when the storage is full.
-
-
-
+RECEIVING , DETECTING & STORAGE UNIT to POWER SUPPLY &  LOCOMOTORY UNIT  (SPATIAL): receiving ,detecting & supply unit (sensor for detection to follow) is connected to the power supply & locomotory unit.
 
 
         
