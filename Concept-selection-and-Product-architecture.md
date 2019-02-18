@@ -118,15 +118,14 @@
 * The system gets activated or gets command from keypad.
 
 # CLUSTERING OF SUB SYSTEMS : 
-![screenshot 73](https://user-images.githubusercontent.com/46928249/52898459-50e5b480-3204-11e9-98a6-6b99dbd45b8b.png)
+![screenshot 78](https://user-images.githubusercontent.com/46928249/52946144-56c0ce80-3399-11e9-92a9-d65016331620.png)
+
 
 
 # SUBSYSTEMS LIST :
 
-### 1) Power supply unit
-### 2) Receiving and Detecting unit
-### 3) Storage unit 
-### 4) Locomotary unit
+### 1) Power supply & Locomotary unit
+### 2) Receiving , Detecting & Storage unit
 
 # FUNCTIONAL TREE V/S COMPONENT HIERARCHY
 
@@ -143,15 +142,15 @@
 
 # INTERACTIONS BETWEEN THE SUBSYSTEMS : 
 
-### 1) POWER SUPPLY UNIT     
+### 1) POWER SUPPLY & LOCOMOTARY UNIT     
 (Subsystem 1)
       
-|           |RECEIVING AND DETECTING UNIT|LOCOMOTARY UNIT |STORAGE UNIT   |
-|-----------|----------------|----------------------------|---------------|
-|Energy Interaction |  1  |  1  |  1  |
-|Data Interaction   | 0  |  0  |  0  |
-|material Interaction |  0  |  0  |  0  |
-|Spatial Interaction  |  0  |  0  |  0  | 
+|           |RECEIVING , DETECTING & STORAGE UNIT UNIT| 
+|-----------|-----------------------------------------|
+|Energy Interaction |  1  | 
+|Data Interaction   | 1 | 
+|material Interaction |  0  | 
+|Spatial Interaction  |  1  |  
 
 ## JUSTIFICATION
 
@@ -161,17 +160,25 @@ POWER SUPPLY UNIT to STORAGE UNIT (ENERGY) : Power supply unit supplies energy t
 
 POWER SUPPLY  UNIT TO LOCOMOTORY UNIT (ENERGY) : power supply unit supplies energy to locomotory unit to perform locomotory actions.
 
+LOCOMOTORY  UNIT to POWER SUPPLY UNIT ( ENERGY ) : Locomotory unit receives energy from the power supply unit to perform locomotory functions.
+
+LOCOMOTORY  UNIT to RECEIVING AND DETECTING UNIT ( DATA ) : locomotory unit receives data from the receiving & detecting unit.
+
+LOCOMOTORY  UNIT to RECEIVING AND DETECTING UNIT ( SPATIAL ) : a part of the receiving & detecting unit (sensor for detection to follow) is connected to the locomotory unit.
+
+LOCOMOTORY  UNIT to STORAGE UNIT ( DATA  ) : There is flow of data from storage unit to locomotory unit when the storage is full. 
 
 
-### 2) RECEIVING AND DETECTING UNIT
+
+### 2) RECEIVING AND DETECTING & STORAGE UNIT
 (Subsystem 2)
 
-|            |POWER SUPPLY UNIT | STORAGE UNIT  | LOCOMOTARY UNIT |
-|------------|----------------|-----------------------------|---------------|
-|Energy Interaction |  1  |  0  |  0  |
-|Data Interaction   |  0  |  1  |  1  |
-|Material Interaction|  0  |  0  |  0  |
-|Spatial Interaction |  0  |  1  |  1  |
+|            |POWER SUPPLY & LOCOMOTARY UNIT |
+|------------|-------------------------------|
+|Energy Interaction |  1  | 
+|Data Interaction   |  1 | 
+|Material Interaction|  0  | 
+|Spatial Interaction |  1 | 
 
 ## JUSTIFICATION 
 
@@ -185,45 +192,16 @@ RECEIVING AND DETECTING UNIT to LOCOMOTORY UNIT( DATA) : There is flow of data f
 
 RECEIVING AND DETECTING UNIT to LOCOMOTORY UNIT( SPATIAL ) :  A part of the receiving & detecting unit (sensor for detection to follow) is connected to the locomotory unit.
 
-
-### 3) STORAGE UNIT 
-(Subsystem 3)
-
-|                |POWER SUPPLY UNIT|RECEIVING AND DETECTING UNIT| LOCOMOTARY UNIT|
-|----------------|----------------|---------------|-------------|
-|Energy Interaction  |  1  |  0  |  0  |
-|Data Interaction  |  0  |  1  |  1  |
-|Material Interaction |  0  |  0  |  0  |
-|Spatial Interaction  |  0  |  1  |  0  |
-
-## JUSTIFICATION 
-
 STORAGE UNIT  to POWER SUPPLY UNIT ( ENERGY ) : Storage unit receives energy from the power supply unit to perform storage functions.
 
 STORAGE UNIT to RECEIVING AND DETECTING UNIT ( DATA  ) : Storage unit receives data from the receiving & detecting unit.
 
 STORAGE UNIT to RECEIVING AND DETECTING UNIT ( SPATIAL ) : A part of receiving & detecting unit (sensor to detect the paper ball ) is connected to the storage unit.
 
-STORAGE UNIT to LOCOMOTORY UNIT ( DATA  ) : There is flow of data from storage unit to locomotory unit when the storage is full. 
+STORAGE UNIT to LOCOMOTORY UNIT ( DATA  ) : There is flow of data from storage unit to locomotory unit when the storage is full.
 
 
-### 4)LOCOMOTARY UNIT
-(Subsystem 4)
 
-|                |POWER SUPPLY UNIT|RECEIVING AND DETECTING UNIT| STORAGE UNIT |
-|----------------|----------------|---------------|----------------------------|
-|Energy Interaction|  1  |  0  |  0  |
-|Data Interaction|  0  |  1  |  1  |
-|Material Interaction|  0  |  0  |  0  |
-|Spatial Interaction|  0  |  1  |  0  |  
 
-## JUSTIFICATION 
 
-LOCOMOTORY  UNIT to POWER SUPPLY UNIT ( ENERGY ) : Locomotory unit receives energy from the power supply unit to perform locomotory functions.
-
-LOCOMOTORY  UNIT to RECEIVING AND DETECTING UNIT ( DATA ) : locomotory unit receives data from the receiving & detecting unit.
-
-LOCOMOTORY  UNIT to RECEIVING AND DETECTING UNIT ( SPATIAL ) : a part of the receiving & detecting unit (sensor for detection to follow) is connected to the locomotory unit.
-
-LOCOMOTORY  UNIT to STORAGE UNIT ( DATA  ) : There is flow of data from storage unit to locomotory unit when the storage is full. 
         
