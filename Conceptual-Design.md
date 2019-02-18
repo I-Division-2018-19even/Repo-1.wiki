@@ -42,4 +42,18 @@
 ## Morphological Chart:
 ![screenshot 68](https://user-images.githubusercontent.com/46928249/52852547-ed458380-313e-11e9-988c-7d5e09b6d863.png)
 
+# CONCEPT DESIGN:
+
+## DESIGN 1
+![l](https://user-images.githubusercontent.com/46920842/52916438-845c3800-3305-11e9-9c9a-630e1c33ef2d.jpeg)
+
+ ## DESIGN 2
+![new doc 2019-02-17 10 16 14_5](https://user-images.githubusercontent.com/46929385/52933951-e454dd80-3309-11e9-8dd9-0abaa4e2ec68.jpg)
+
+## DESIGN 3
+![j](https://user-images.githubusercontent.com/46920842/52916433-6f7fa480-3305-11e9-838c-2c5d26618691.jpeg)
+
+## DESIGN 4
+![m](https://user-images.githubusercontent.com/46920842/52916398-039d3c00-3305-11e9-8a94-6d20d0757a24.jpeg)
+
 
