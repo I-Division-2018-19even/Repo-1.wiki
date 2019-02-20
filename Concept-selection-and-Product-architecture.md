@@ -129,7 +129,8 @@
 
 # FUNCTIONAL TREE V/S COMPONENT HIERARCHY
 
-![screenshot 80](https://user-images.githubusercontent.com/46928249/52948189-d00ef000-339e-11e9-94fa-44458d15577e.png)
+![screenshot 82](https://user-images.githubusercontent.com/46928249/53062406-bc6ea100-34e6-11e9-83d9-ced8cbe96dd7.png)
+
 
 
 # INTERACTIONS BETWEEN THE SUBSYSTEMS : 
