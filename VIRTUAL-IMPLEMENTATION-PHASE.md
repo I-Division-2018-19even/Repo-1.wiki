@@ -16,16 +16,17 @@
 
 | SERIAL NO. | PART NAME | MATERIALS WITH WHICH THE PART IS MADE UP | DESCRIPTION ABOUT THE PART | QUANTITY REQUIRED | FABRICATION PROCESS |
 |------------|-----------|--------------------------|----------------------------|-------------------|---------------------|
-| 1 | ULTRASONIC SENSOR | - |  Range-(min)=3 cm and (max)=4 m  ;  global current consumption=15 mA   ; supply voltage-5 V ;  dimensions(outline)= 43 * 20 * 15 mm | 1 | - |
-| 2 | IR SENSOR (obstacle avoidance) | - | 5 V DC operating voltage  ; Range= upto 20 cm ; 20 mA supply current | 2 | - |
-| 3 | MOTOR DRIVER | - | L298N | 1 | - |  
-| 4 | KEYPAD |- | (4 * 4) | 1 | - |
-| 5 | SERVO MOTOR (SMALL)| - | 1.8 kgcm, 180 deg | 1 | - |
-| 6 | ARDUINO | - | Micro controller- ATmega2560 | 1| - |
+| 1 | Ultrasonic sensor | - |  Range-(min)=3 cm and (max)=4 m  ;  global current consumption=15 mA   ; supply voltage-5 V ;  dimensions(outline)= 43 * 20 * 15 mm | 1 | - |
+| 2 | IR sensor (obstacle avoidance) | - | 5 V DC operating voltage  ; Range= upto 20 cm ; 20 mA supply current | 2 | - |
+| 3 | Motor driver | - | L298N | 1 | - |  
+| 4 | Keypad |- | (4 * 4) | 1 | - |
+| 5 | Servo motor (toy)| - | 1.8 kgcm, 180 deg | 1 | - |
+| 6 | Arduino | - | Micro controller- ATmega2560 | 1| - |
 | 7 | MG995 servo motor| - |Stall torque at 4.8 V = 10 kgcm , at 6.6 V = 12 kgcm | 1 | - | 
-| 8 | CHASSIS| Carbon steel |16 * 16 cm; 2 L clamps and 1 castor wheel| 1 | - |
+| 8 | Chassis| Carbon steel |16 * 16 cm; 2 L clamps and 1 castor wheel| 1 | - |
 |9 | Mini breadboard | - | 48 * 35 * 10; 170 tie points | 1 | - |
 |10| DC Motor | - | 12 V , 60 rpm | 2 | - |
 |11 | Cylindrical Container | - | Thickness = 3 mm; Height = 150 mm; Outer radius = 140 mm; Inner radius = 137 mm| 1 | 3D Modelling |
 | 12 | Linkages | -| Length = 12.5 cm each | 3 | 3D Modelling |
 | 13 | Hinge | Plastic | - | 1 | -|
+|    |     |  |   |  |  |
