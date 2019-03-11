@@ -17,10 +17,15 @@
 | SERIAL NO. | PART NAME | MATERIALS WITH WHICH THE PART IS MADE UP | DESCRIPTION ABOUT THE PART | QUANTITY REQUIRED | FABRICATION PROCESS |
 |------------|-----------|--------------------------|----------------------------|-------------------|---------------------|
 | 1 | ULTRASONIC SENSOR | - |  Range-(min)=3 cm and (max)=4 m  ;  global current consumption=15 mA   ; supply voltage-5 V ;  dimensions(outline)= 43 * 20 * 15 mm | 1 | - |
-| 2 | IR SENSOR (obstacle avoidance) | - | **a}** 5VDC operating voltage  ;**b}** Range=upto 20 cm ;**c}** 20mA supply current | 2 | - |
+| 2 | IR SENSOR (obstacle avoidance) | - | **a}** 5 V DC operating voltage  ;**b}** Range= upto 20 cm ;**c}** 20 mA supply current | 2 | - |
 | 3 | MOTOR DRIVER (L298N) | - | **a}** motor channels=2 ;**b}** max.operating voltage=46 V; **c}** peak output current per channel=2 A | 1 | - |  
-| 4 | KEYPAD(4 * 4) |- | **a}** max current through each button=30 mA; **b}** adhesive backing | 1 | - |
-| 5 | SERVO MOTOR (SMALL)| - | **a}** speed = 0.12 sec/60 degrees (4.8 V)0.10 sec/60 degrees (6.0 V); **b}** torque=1.5 kgf-cm(4.8 V)2.0 kgf-cm(6.0 V) | 1 | - |
-| 6 | ARDUINO 2560| - | **a}** micro controller- ATmega2560; **b}** operating voltage= 5V; **c}** input voltage=5-12V; **d}** digital I/O pins=54; **e}** analog input pins=16;| 1| - |
-| 7 | MG995 servo motor| - | **a}** dimension=40.7 * 19.7 * 42.9 mm; **b}** operating speed ->20 sec/60 deg(4.8V no load) ->16 sec/60 deg(6.0V no load); **c}** stall torque= 10 kg-cm at 4.8 V and 12 kg-cm at 6 V; **d}** operating voltage=4.8 V-7.2 V;| 1 | - | 
-| 8 | CHASSIS | - |**a}** made up of carbon steel; **b}** Lclamp breadth=5.2 V; **c}** Lclamp length= 5 cm;**d}**  dimensions=16 * 16 cm; **e}** 2Lclamps and 1 castor wheel| 1 | - |
+| 4 | KEYPAD(4 * 4) |- | **a}** max current through each button=30 mA | 1 | - |
+| 5 | SERVO MOTOR (SMALL)| - | 1.8 kgcm, 180 deg | 1 | - |
+| 6 | ARDUINO | - | micro controller- ATmega2560 | 1| - |
+| 7 | MG995 servo motor| - |  dimension=40.7 * 19.7 * 42.9 mm; operating speed ->20 sec/60 deg(4.8V no load) ->16 sec/60 deg(6.0V no load); stall torque= 10 kg-cm at 4.8 V and 12 kg-cm at 6 V; operating voltage=4.8 V-7.2 V;| 1 | - | 
+| 8 | CHASSIS | - | made up of carbon steel; dimensions=16 * 16 cm; 2 L clamps and 1 castor wheel| 1 | - |
+|9 | Mini breadboard | - | 48 * 35 * 10; 170 tie points | 1 | - |
+|10| DC Motor | - | 12 V , 60 rpm | 2 | - |
+|11 | Cylindrical Container | - | Thickness = 3 mm; Height = 150 mm; Outer radius = 140 mm; Inner radius = 137 mm| 1 | 3D Modelling |
+| 12 | Linkages | -| Length = 12.5 cm each | 3 | 3D Modelling |
+| 13 | Hinge | Plastic | - | 1 | -|
