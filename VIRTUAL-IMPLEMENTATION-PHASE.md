@@ -19,7 +19,7 @@
 | 1 | Ultrasonic sensor | - |  Range-(min)=3 cm and (max)=4 m  ;  global current consumption=15 mA   ; supply voltage-5 V ;  dimensions(outline)= 43 * 20 * 15 mm | 1 | - |
 | 2 | IR sensor (obstacle avoidance) | - | 5 V DC operating voltage  ; Range= upto 20 cm ; 20 mA supply current | 2 | - |
 | 3 | Motor driver | - | L298N | 1 | - |  
-| 4 | Keypad |- | (4 * 4) | 1 | - |
+| 4 | Keypad |- | (1 * 4) | 1 | - |
 | 5 | Servo motor (toy)| - | 1.8 kgcm, 180 deg | 1 | - |
 | 6 | Arduino | - | Micro controller- ATmega2560 | 1| - |
 | 7 | MG995 servo motor| - |Stall torque at 4.8 V = 10 kgcm , at 6.6 V = 12 kgcm | 1 | - | 
