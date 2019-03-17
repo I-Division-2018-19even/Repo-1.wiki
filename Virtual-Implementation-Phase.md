@@ -12,6 +12,8 @@
 ![Screenshot (85)](https://user-images.githubusercontent.com/46928249/54088484-70e04200-4384-11e9-9c2f-61bfe756b4b0.png)
 ## 3 D Model:
 
+## Circuit diagram of entire system : 
+
 # Bill Of Materials 
 
 | SERIAL NO. | PART NAME: | MATERIALS WITH WHICH THE PART IS MADE OF: | DESCRIPTION ABOUT THE PART: | QUANTITY REQUIRED: | FABRICATION PROCESS: |
