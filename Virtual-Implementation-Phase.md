@@ -37,3 +37,4 @@
 | 13 | Hinge | Plastic | - | 1 | -|
 | 14 | Nuts  | Carbon steel | -  | 10 - 15 | - |
 | 15 | Bolts | Carbon steel | - | 10 - 15 | - |
+| 16| Battery | - | 1.2Ah 12 V| -| -|
