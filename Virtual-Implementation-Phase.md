@@ -29,7 +29,7 @@
 | 5 | Servo motor (toy)| - | 1.8 kgcm, 180 deg | 1 | - |
 | 6 | Arduino | - | Micro controller- ATmega2560 | 1| - |
 | 7 | MG995 servo motor| - |Stall torque at 4.8 V = 10 kgcm , at 6.6 V = 12 kgcm | 1 | - | 
-| 8 | Chassis| Carbon steel |16 * 16 cm; 2 L clamps and 1 castor wheel| 1 | - |
+| 8 | Chassis| Carbon steel |16 * 16 cm| 1 | - |
 |9 | Mini breadboard | - | 48 * 35 * 10; 170 tie points | 1 | - |
 |10| DC Motor | - | 12 V , 60 rpm | 2 | - |
 |11 | Cylindrical Container | - | Thickness = 3 mm; Height = 150 mm; Outer radius = 140 mm; Inner radius = 137 mm| 1 | 3D Modelling |
