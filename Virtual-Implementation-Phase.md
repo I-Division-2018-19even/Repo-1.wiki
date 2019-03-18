@@ -14,6 +14,7 @@
 
 ## Circuit diagram of entire system : 
 ![Screenshot (4)](https://user-images.githubusercontent.com/46929385/54492866-2add2e00-48f0-11e9-960b-52ea241ad013.png)
+## Flow chart of entire system :
 
 # Bill Of Materials 
 
