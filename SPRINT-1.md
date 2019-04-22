@@ -20,17 +20,21 @@
 
 ## CODE:
 #include <Servo.h>
+
 #include "NewPing.h"
 
 Servo myservo; 
 
 #define TRIGGER_PIN  10
+
 #define ECHO_PIN     9
+
 #define MAX_DISTANCE 400
 
 NewPing sonar(TRIGGER_PIN, ECHO_PIN, MAX_DISTANCE);
 
 float distance;
+
 int pos = 0;  
  
 void setup() {
@@ -55,4 +59,5 @@ void loop() {
       myservo.write(pos);              
       delay(60);                    
     }
+
   }
