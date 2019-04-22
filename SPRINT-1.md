@@ -19,3 +19,4 @@
 ![Screenshot (79)](https://user-images.githubusercontent.com/46914385/56486183-750b8d80-64f4-11e9-9b2f-1f9e14500390.png)
 
 ## CODE:
+![myservo](https://user-images.githubusercontent.com/46914385/56488482-1b0ec600-64fc-11e9-9632-e49bb10dc826.jpeg)
