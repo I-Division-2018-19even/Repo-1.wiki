@@ -67,8 +67,8 @@ void loop()
 
      delay(500);
 
-    for (pos = 80; pos >= 0; pos -= 1)
- 
+  for (pos = 80; pos >= 0; pos -= 1)
+     
     {
       myservo.write(pos);  
             
