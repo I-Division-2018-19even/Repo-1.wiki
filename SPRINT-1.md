@@ -37,27 +37,42 @@ float distance;
 
 int pos = 0;  
  
-void setup() {
+void setup()
+ {
+
   myservo.attach(3);  
+
   Serial.begin(9600);
+
 }
 
-void loop() {
+void loop() 
+{
 
   distance = sonar.ping_cm();
+
   Serial.println(distance);
+
   if(distance<=6 && distance>=3)
   { 
+
     for (pos = 0; pos <= 80; pos += 1)
+
     {    
-      myservo.write(pos);             
+
+      myservo.write(pos); 
+            
       delay(60);                    
     }
+
      delay(500);
+
     for (pos = 80; pos >= 0; pos -= 1) 
     {
-      myservo.write(pos);              
-      delay(60);                    
+      myservo.write(pos);  
+            
+      delay(60);  
+                  
     }
 
   }
