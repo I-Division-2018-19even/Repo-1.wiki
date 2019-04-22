@@ -54,15 +54,17 @@ void loop()
   Serial.println(distance);
 
   if(distance<=6 && distance>=3)
+
   { 
 
-    for (pos = 0; pos <= 80; pos += 1)
+       for (pos = 0; pos <= 80; pos += 1)
 
-    {    
-
-      myservo.write(pos); 
+    {  
+  
+        myservo.write(pos); 
             
-      delay(60);                    
+        delay(60); 
+                   
     }
 
      delay(500);
@@ -70,6 +72,7 @@ void loop()
   for (pos = 80; pos >= 0; pos -= 1)
      
     {
+
       myservo.write(pos);  
             
       delay(60);  
