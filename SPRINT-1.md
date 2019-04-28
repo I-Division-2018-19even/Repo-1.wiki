@@ -1,5 +1,6 @@
+# BUILDING PHASE
 
-# SUB SYSTEM: Receiving , Detecting & Storage unit
+## SUB SYSTEM: Receiving , Detecting & Storage unit
 
 ## FABRICATION PLAN:-
 | Parts of the sprint | Fabrication |
@@ -10,5 +11,9 @@
 |4.Loader bucket|Plastic| 
 |5.Head cover | Foam sheet |
 
-## CODE:
+## INTERACTION ASPECT DETAILS:
+
+## PROGRAM:
 ![myservo](https://user-images.githubusercontent.com/46914385/56488482-1b0ec600-64fc-11e9-9632-e49bb10dc826.jpeg)
+
+## IMAGE OF SUBSYSTEM:
