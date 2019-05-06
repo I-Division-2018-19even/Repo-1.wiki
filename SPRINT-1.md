@@ -13,6 +13,9 @@
 
 ## INTERACTION ASPECT DETAILS:
 
+### Energy interaction : 
+### Data interaction : 
+
 ## PROGRAM:
 ![myservo](https://user-images.githubusercontent.com/46914385/56488482-1b0ec600-64fc-11e9-9632-e49bb10dc826.jpeg)
 
