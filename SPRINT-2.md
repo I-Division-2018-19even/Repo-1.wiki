@@ -9,7 +9,7 @@
 |3. 2 DC motors | 200 rpm each|
 |4. Nuts and bolts | 4 mm |
 |5. Ultrasonic sensor| -|
-
+|6. Bluetooth module| - |
 ## INTERACTION ASPECT DETAILS:
 
 ### Energy interaction :
