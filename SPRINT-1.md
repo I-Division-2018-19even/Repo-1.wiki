@@ -17,6 +17,7 @@
 ![myservo](https://user-images.githubusercontent.com/46914385/56488482-1b0ec600-64fc-11e9-9632-e49bb10dc826.jpeg)
 
 ## IMAGE OF SUBSYSTEM:
+![subsystem1](https://user-images.githubusercontent.com/46914385/57206447-638daf80-6fe3-11e9-8776-671184f7eeea.jpeg)
 
 
 # TESTING PHASE:
