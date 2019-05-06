@@ -14,7 +14,15 @@
 ## INTERACTION ASPECT DETAILS:
 
 ### Energy interaction : 
+* The metal gear servo motor is powered through converted 5V supply using 12V to 5V converter with the help of 7805 IC.
+* The ultrasonic sensor is also powered through the converted 5V supply, thus energy interaction exists between servo and ultrasonic sensor.
+
 ### Data interaction : 
+* Both ultrasonic sensor and servo have been coded through Arduino.
+* On detecting the paper ball, the signal is sent from the ultrasonic sensor to the servo.
+
+### Spatial interaction :
+* The linkage moves as the servo rotates.
 
 ## PROGRAM:
 ![myservo](https://user-images.githubusercontent.com/46914385/56488482-1b0ec600-64fc-11e9-9632-e49bb10dc826.jpeg)
@@ -26,3 +34,4 @@
 # TESTING PHASE:
 
 ## Functionality test report
+
