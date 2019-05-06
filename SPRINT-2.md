@@ -164,3 +164,10 @@ void loop() {
 
 ### IMAGE OF SUBSYSTEM:
 ![subsystemryry](https://user-images.githubusercontent.com/46914385/57206452-68eafa00-6fe3-11e9-8b01-39709ca232de.jpeg)
+
+
+## TESTING PHASE:
+### FUNCTIONALITY TEST :
+|Function | Planned inputs for the function | Test procedure for checking the functions | Expected output for the function | Actual output after testing | Pass/Fail |
+|---------|---------------------------------|-------------------------------------------|--------------------------------|-----------------------------|------------|
+| 1 | Rotation of the wheels with respect to the input given from the app | Input through app and checking functionality | Ultrasonic sensor calculates distance and the wheels move with respect to the input| The wheels rotate according to the input given through the app | Pass | 
