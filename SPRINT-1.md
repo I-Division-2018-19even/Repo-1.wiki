@@ -35,3 +35,6 @@
 
 ## Functionality test report
 
+|Function | Planned inputs for the function | Test procedure for checking function | Expected output for the function | Actual output after testing |Pass/Fail |
+|---------|---------------------------------|---------------------------------------|---------------------------------|-------------------------------|-----------|
+| 1 | Ascending and descending movement of the loader | Placing the paper balls and checking the expected simulation of the linkage | Ultrasonic sensor must detect the paper balls and the linkage must get simulated | Paper balls sensed and linkage simulated accordingly | Pass |
