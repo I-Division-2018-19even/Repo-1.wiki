@@ -7,7 +7,7 @@
 
 # Receiving , Detecting & Storage unit:
 ## Flow chart:
-![Screenshot (98)](https://user-images.githubusercontent.com/46928249/54088489-7473c900-4384-11e9-85e6-6f641434e62e.png)
+![Screenshot (104)](https://user-images.githubusercontent.com/46928249/57206691-920c8a00-6fe5-11e9-91f8-4db36c0c1d92.png)
 ## Circuit diagram
 ![Screenshot (85)](https://user-images.githubusercontent.com/46928249/54088484-70e04200-4384-11e9-9c2f-61bfe756b4b0.png)
 ## 3 D Model:
